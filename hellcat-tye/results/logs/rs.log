@@ -1,0 +1,35 @@
+[    4s] train utterances 472 alternatives 1053
+[    7s] eval utterances 409 alternatives 1146
+[    7s] unique texts 3080
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.18it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.22it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.70it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.48it/s]
+[W1128 15:49:37.795017806 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 870318080 bytes (free: 835780608, total: 33668988928).
+[W1128 15:49:40.817994287 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1019215872 bytes (free: 988872704, total: 33668988928).
+[W1128 15:49:43.958851007 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1134559232 bytes (free: 873529344, total: 33668988928).
+[W1128 15:49:46.257996152 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1281359872 bytes (free: 1011941376, total: 33668988928).
+[   32s] LM done: kanana
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.26it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.25it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.25it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.40it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.33it/s]
+[W1128 15:49:57.123457911 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 572522496 bytes (free: 477167616, total: 33668988928).
+[W1128 15:50:02.622332436 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 740294656 bytes (free: 384892928, total: 33668988928).
+[W1128 15:50:08.103664113 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 960495616 bytes (free: 116457472, total: 33668988928).
+[   52s] LM done: midm
+/workspace/hc/venv/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+[   85s]   AM w_ft_b fold4 done 94
+[  103s]   AM w_ft_b fold3 done 94
+[  121s]   AM w_ft_b fold0 done 95
+[  139s]   AM w_ft_b fold2 done 94
+[  157s]   AM w_ft_b fold1 done 95
+[  238s]   AM w_ft_b full done 409
+[  238s] AM done: w_ft_b
+[  253s]   AM w_turbo_ft fold4 done 94
+[  263s]   AM w_turbo_ft fold3 done 94
+[  272s]   AM w_turbo_ft fold0 done 95
+[  282s]   AM w_turbo_ft fold2 done 94
+[  291s]   AM w_turbo_ft fold1 done 95
+[  335s]   AM w_turbo_ft full done 409
+[  336s] AM done: w_turbo_ft
+[  336s] wrote /workspace/hc/out/rescore_feats.json features: ['lm_kanana', 'lm_midm', 'am_w_ft_b', 'am_w_turbo_ft']
+[  336s] === ALL DONE ===
+EXIT 0

@@ -1,0 +1,14 @@
+{
+ "model": "gbdt_d3",
+ "threshold": 0.4,
+ "train_cv_cer": 1.236584227718152,
+ "train_base": 1.6472235184321045,
+ "eval_base": 1.950895083966081,
+ "eval_cer": 1.3246134234883333,
+ "features": [
+  "am_w_ft_b",
+  "am_w_turbo_ft",
+  "lm_kanana",
+  "lm_midm"
+ ]
+}
