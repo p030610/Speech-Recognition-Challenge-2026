@@ -1,0 +1,17 @@
+{
+ "model": "gbdt_d3",
+ "threshold": 0.7,
+ "train_cv_cer": 0.919272048530098,
+ "train_base": 1.3485767615492301,
+ "eval_base": 1.5185944687690518,
+ "eval_cer": 0.8923128082913041,
+ "features": [
+  "am_sv_ctc",
+  "am_w_ft_b",
+  "am_w_turbo_ft",
+  "lm_kanana2b",
+  "lm_midm_mini"
+ ],
+ "sensevoice": true,
+ "feats_file": "rescore_feats_sv0.5.json"
+}
