@@ -1,0 +1,12 @@
+# on top of gimghoon/speech_leaderboard requirements.txt
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+onnxruntime>=1.17          # Smart Turn v3.2 (audio model)
+transformers>=4.40         # WhisperFeatureExtractor for Smart Turn
+huggingface_hub>=0.23      # model download
+pyarrow>=14                # tools/fetch_ext_ko.py
+sherpa-onnx>=1.10          # SenseVoice-Small ONNX runtime (CPU ASR)
+# versions used for the reported numbers (Python 3.10, CPU):
+#   onnxruntime 1.23.2, sherpa-onnx 2.0.4, transformers 5.20.2,
+#   numpy 2.2.6, scipy 1.15.3, soundfile 0.14.0, huggingface_hub 2.6.0

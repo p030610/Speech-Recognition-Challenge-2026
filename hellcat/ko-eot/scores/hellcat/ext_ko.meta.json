@@ -1,0 +1,9 @@
+{
+  "detector": "Hellcat SmartTurn+KoEnding",
+  "n_turns": 377,
+  "n_queries": 7158,
+  "audio_s": 3576.01,
+  "compute_s": 448.1,
+  "rtf": 0.1253,
+  "ms_per_query": 62.6
+}

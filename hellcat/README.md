@@ -10,6 +10,7 @@ Speech Recognition Challenge 2026(아주대학교 음성인식)에서 1조(Hellc
 | [team08_campusvoice-rt](team08_campusvoice-rt/) | 8조 [CampusVoice-RT](https://github.com/ekgP525/asr-challenge) | 잡음 속 실시간 한국어 인식 (지연 ≤ 1.0 s) | 잡음 평균 CER ↓ | **9.92** | 12.27 | PR |
 | [team12_kbo-listen](team12_kbo-listen/) | 12조 [KBO-Listen](https://github.com/jhm991231/kbo-listen) | 야구 중계를 듣고 볼카운트 맞히기 | exact ↑ | **99.5 %** (test) | 93.1 % | 이슈 |
 | [team17_kdf](team17_kdf/) | 17조 [KDF](https://github.com/JunYoungHur/kdf-challenge) | 한국어 생성 음성 탐지 (v1, v2) | v1 EER unseen ↓ / v2 최악 미탐지 ↓ | **4.60 % / 2.0 %** | 50.1 % / 85.4 % | 이슈 |
+| [ko-eot](ko-eot/) | 김지훈 조 [한국어 말차례 종료 판단](https://github.com/gimghoon/speech_leaderboard) | 사용자가 말을 끝냈는지 판단 (멈춤은 기다리고 끝은 빨리) | Ext-test Lat@5% ↓ | **568 ms** | 718 ms | 코드 제출 (이슈) |
 | [myanmar_speech-translation](myanmar_speech-translation/) | [Myanmar Speech Recognition & Translation](https://github.com/AyeChannPhyo/Speech-Recognition-Challenge) | 미얀마어 인식 + 영어·한국어 번역 | CER ↓ / BLEU ↑ | **0.054 / 영 25.4** | 0.127 / 영 12.6 | PR |
 | [k-numasr](k-numasr/) | [K-NumASR](https://github.com/JinsooKim0118/K-NumASR) | 숫자가 든 한국어 인식 | NEM ↑ (값 기준) | **94.7** | 91.1 | PR |
 
