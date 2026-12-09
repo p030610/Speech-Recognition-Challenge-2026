@@ -1,0 +1,65 @@
+== klueB: klue/roberta-base lr 3e-05 ep 5 base 11514
+[text] text-train only
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.4995 34s | gold 0.8199 turbo 0.7862 qwen 0.8019
+  ep2 loss 0.8267 118s | gold 0.8737 turbo 0.8386 qwen 0.8498
+  ep3 loss 0.4695 200s | gold 0.8879 turbo 0.8445 qwen 0.8513
+  ep4 loss 0.3080 228s | gold 0.8894 turbo 0.8543 qwen 0.8602
+  ep5 loss 0.2261 296s | gold 0.8931 turbo 0.8520 qwen 0.8640
+[cv fold 0] train 13577 held-out 235
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.3790 57s
+  ep2 loss 0.7513 108s
+  ep3 loss 0.4213 150s
+  ep4 loss 0.2706 236s
+  ep5 loss 0.1925 286s
+  held-out acc: gold 0.8809 turbo 0.8553 qwen 0.8681
+[cv fold 1] train 13442 held-out 270
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.3879 29s
+  ep2 loss 0.7498 72s
+  ep3 loss 0.4292 128s
+  ep4 loss 0.2816 169s
+  ep5 loss 0.1998 213s
+  held-out acc: gold 0.9148 turbo 0.8926 qwen 0.8778
+[cv fold 2] train 13427 held-out 277
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.4054 86s
+  ep2 loss 0.7464 122s
+  ep3 loss 0.4119 150s
+  ep4 loss 0.2696 208s
+  ep5 loss 0.1920 274s
+  held-out acc: gold 0.8592 turbo 0.7906 qwen 0.8303
+[cv fold 3] train 13475 held-out 274
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.3898 37s
+  ep2 loss 0.7676 90s
+  ep3 loss 0.4388 189s
+  ep4 loss 0.2812 223s
+  ep5 loss 0.1995 260s
+  held-out acc: gold 0.9088 turbo 0.8978 qwen 0.9015
+[cv fold 4] train 13437 held-out 282
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.3885 70s
+  ep2 loss 0.7533 120s
+  ep3 loss 0.4181 167s
+  ep4 loss 0.2753 222s
+  ep5 loss 0.1951 261s
+  held-out acc: gold 0.8582 turbo 0.8262 qwen 0.8333
+[cv] out-of-fold acc: gold 0.8842 turbo 0.8520 qwen 0.8617
+[final] train 13961
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at klue/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.3829 33s
+  ep2 loss 0.7406 129s
+  ep3 loss 0.4166 201s
+  ep4 loss 0.2730 253s
+  ep5 loss 0.1934 304s
+  saved fp16 -> ckpt/klueB
+[done]

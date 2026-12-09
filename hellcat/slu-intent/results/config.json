@@ -1,0 +1,18 @@
+{
+ "models": [
+  "klueB2_s44",
+  "klueL_s42",
+  "koelB_s42",
+  "kbertB_s42"
+ ],
+ "engines": [
+  "qwen",
+  "turbo"
+ ],
+ "cer_engine": "qwen",
+ "temperature": 0.95,
+ "audio_train_accuracy": 0.8857,
+ "audio_train_macro_f1": 0.8393,
+ "n_audio_train": 1338,
+ "sources": "klueB:cv,klueB2_s43:text,klueB2_s44:text,klueL_s42:text,koelB_s42:text,kbertB_s42:text"
+}

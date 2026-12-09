@@ -1,0 +1,1 @@
+{"system": "hellcat_cascade", "track": "Other", "description": "hellcat_cascade", "reference_only": false, "n": 695, "accuracy": 0.8849, "macro_f1": 0.8374, "ece": 0.0269, "latency_ms_median": 1224.1, "latency_ms_p90": 2995.7, "cer": 0.0398}

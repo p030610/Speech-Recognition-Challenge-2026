@@ -1,0 +1,11 @@
+[gpu] free 14.4 GiB (wanted 6.0), cap 0.12
+`torch_dtype` is deprecated! Use `dtype` instead!
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+0/695
+100/695
+200/695
+300/695
+400/695
+500/695
+600/695
+[done] asr turbo: 695 rows -> results/stage_asr_turbo.jsonl | median 106.6 ms | peak GPU reserved 1.71 GiB

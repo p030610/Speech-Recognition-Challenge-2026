@@ -1,0 +1,10 @@
+validation rows: 2033
+split reproduced: eval 695 utt / 7 spk, audio-train 1338 utt / 14 spk
+decode check on eval id 15247: len 43200 vs 43200, max|diff| 0.00002
+source sampling rates: {48000}
+downloading MASSIVE 1.1 ...
+  en-US train 11514
+  ja-JP train 11514
+  zh-CN train 11514
+text train 11514 | text dev (eval ids removed) 1338 | labels 60
+[done]

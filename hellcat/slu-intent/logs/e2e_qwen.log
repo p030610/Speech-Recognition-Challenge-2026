@@ -1,0 +1,2 @@
+[gpu] free 14.8 GiB (wanted 14.0), cap 0.17
+[done] asr qwen: 695 rows -> results/stage_asr_qwen.jsonl | median 861.4 ms | peak GPU reserved 4.42 GiB

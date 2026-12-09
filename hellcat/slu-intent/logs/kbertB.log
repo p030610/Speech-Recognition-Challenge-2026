@@ -1,0 +1,13 @@
+[gpu] free 7.5 GiB (wanted 6.0), cap 0.09
+== kbertB: klue/bert-base lr 3e-05 ep 5 base 11514
+[text] text-train only, seed 42 -> kbertB_s42
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at klue/bert-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  ep1 loss 2.2416 45s | gold 0.8520 turbo 0.8184 qwen 0.8259
+  ep2 loss 0.6083 68s | gold 0.8729 turbo 0.8438 qwen 0.8528
+  ep3 loss 0.3436 89s | gold 0.8864 turbo 0.8483 qwen 0.8565
+  ep4 loss 0.2178 114s | gold 0.8849 turbo 0.8475 qwen 0.8543
+  ep5 loss 0.1529 181s | gold 0.8819 turbo 0.8475 qwen 0.8587
+  removed pretrained download pt/models--klue--bert-base
+  saved fp16 -> ckpt/kbertB_s42
+[done]

@@ -12,6 +12,7 @@ Speech Recognition Challenge 2026(아주대학교 음성인식)에서 1조(Hellc
 | [team17_kdf](team17_kdf/) | 17조 [KDF](https://github.com/JunYoungHur/kdf-challenge) | 한국어 생성 음성 탐지 (v1, v2) | v1 EER unseen ↓ / v2 최악 미탐지 ↓ | **4.60 % / 2.0 %** | 50.1 % / 85.4 % | 이슈 |
 | [ko-eot](ko-eot/) | 김지훈 조 [한국어 말차례 종료 판단](https://github.com/gimghoon/speech_leaderboard) | 사용자가 말을 끝냈는지 판단 (멈춤은 기다리고 끝은 빨리) | Ext-test Lat@5% ↓ | **568 ms** | 718 ms | 코드 제출 (이슈) |
 | [speaker-invariance](speaker-invariance/) | 장봉현 조 [Invariant Speaker Attribution](https://github.com/coldbay/speaker-invariance-challenge) | 회의 음성의 화자 귀속을 입력이 흔들려도 일정하게 | Main / Hard 불변 정답률 ↑ | **97.1 % / 91.4 %** (보조 98.6 % / 64.0 %) | 98.6 % / 64.6 % | 이슈 |
+| [slu-intent](slu-intent/) | 김민승 조 [Cascade vs Direct](https://github.com/gitminseung/cascade-vs-direct-slu) | 한국어 음성 명령 의도 인식 (60종) | Accuracy ↑ | **0.8849** | 0.8532 | 이슈 |
 | [myanmar_speech-translation](myanmar_speech-translation/) | [Myanmar Speech Recognition & Translation](https://github.com/AyeChannPhyo/Speech-Recognition-Challenge) | 미얀마어 인식 + 영어·한국어 번역 | CER ↓ / BLEU ↑ | **0.054 / 영 25.4** | 0.127 / 영 12.6 | PR |
 | [k-numasr](k-numasr/) | [K-NumASR](https://github.com/JinsooKim0118/K-NumASR) | 숫자가 든 한국어 인식 | NEM ↑ (값 기준) | **94.7** | 91.1 | PR |
 

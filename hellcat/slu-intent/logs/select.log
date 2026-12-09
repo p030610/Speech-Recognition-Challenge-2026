@@ -1,0 +1,35 @@
+single classifiers on audio-train (n=1338):
+  klueB      gold 0.8842  qwen 0.8617  turbo 0.8520
+  klueB2_s43 gold 0.8871  qwen 0.8617  turbo 0.8438
+  klueB2_s44 gold 0.8894  qwen 0.8647  turbo 0.8558
+  klueL_s42  gold 0.8842  qwen 0.8543  turbo 0.8416
+  koelB_s42  gold 0.8797  qwen 0.8558  turbo 0.8453
+  kbertB_s42 gold 0.8819  qwen 0.8587  turbo 0.8475
+candidates (accuracy on audio-train):
+  0.8857  models=klueB2_s44+klueL_s42+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8842  models=klueB2_s44+kbertB_s42  asr=qwen+turbo
+  0.8834  models=klueB2_s43+klueB2_s44+klueL_s42+kbertB_s42  asr=qwen+turbo
+  0.8827  models=klueB+klueB2_s44+klueL_s42+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8819  models=klueB+klueB2_s44+klueL_s42+kbertB_s42  asr=qwen+turbo
+  0.8819  models=klueB+klueB2_s44+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8812  models=klueB+klueB2_s43+klueB2_s44+klueL_s42+kbertB_s42  asr=qwen+turbo
+  0.8812  models=klueB2_s43+klueB2_s44+klueL_s42+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8812  models=klueB+klueB2_s44+kbertB_s42  asr=qwen+turbo
+  0.8804  models=klueB2_s43+klueB2_s44+klueL_s42+koelB_s42  asr=qwen+turbo
+  0.8804  models=klueB2_s43+klueB2_s44+kbertB_s42  asr=qwen+turbo
+  0.8797  models=klueB+klueB2_s43+klueB2_s44+klueL_s42+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8797  models=klueB+klueB2_s43+klueB2_s44+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8797  models=klueB+klueB2_s44+klueL_s42  asr=qwen+turbo
+  0.8797  models=klueB2_s44+klueL_s42+koelB_s42  asr=qwen+turbo
+  0.8797  models=klueB2_s44+klueL_s42  asr=qwen+turbo
+  0.8789  models=klueB+klueB2_s43+klueB2_s44+klueL_s42  asr=qwen+turbo
+  0.8782  models=klueB+klueB2_s43+klueB2_s44+klueL_s42+koelB_s42  asr=qwen+turbo
+  0.8782  models=klueB+klueB2_s43+klueL_s42+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8782  models=klueB+klueB2_s43+klueL_s42+koelB_s42  asr=qwen+turbo
+  0.8782  models=klueB+klueB2_s43+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8782  models=klueB+klueB2_s44+klueL_s42+koelB_s42  asr=qwen+turbo
+  0.8782  models=klueB2_s43+klueB2_s44+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8782  models=klueB2_s43+klueL_s42+koelB_s42+kbertB_s42  asr=qwen+turbo
+  0.8774  models=klueB+klueB2_s43+klueL_s42+kbertB_s42  asr=qwen+turbo
+chosen: models=('klueB2_s44', 'klueL_s42', 'koelB_s42', 'kbertB_s42') asr=('qwen', 'turbo')  acc 0.8857 macroF1 0.8393  T=0.95  ECE before 0.0333 after 0.0322
+-> out/config.json
