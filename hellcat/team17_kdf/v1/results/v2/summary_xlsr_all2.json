@@ -1,0 +1,91 @@
+{
+ "args": {
+  "tag": "xlsr_all2",
+  "model": "facebook/wav2vec2-xls-r-300m",
+  "holdout": [],
+  "only": [],
+  "steps": 6000,
+  "bs": 16,
+  "lr": 2e-05,
+  "eval_every": 3000,
+  "seed": 0,
+  "paired": true,
+  "mix": true
+ },
+ "train_gens": [
+  "vocos",
+  "dac_16",
+  "dac_24",
+  "dac_44",
+  "encodec_12",
+  "encodec_24",
+  "encodec_3",
+  "encodec_6",
+  "griffinlim",
+  "hifigan_t5",
+  "mimi",
+  "sb_hifigan_16",
+  "sb_hifigan_22",
+  "sb_hifigan_lj",
+  "snac",
+  "univnet",
+  "vocos_enc",
+  "vocos_enc12"
+ ],
+ "hist": [
+  {
+   "step": 3000,
+   "dev": {
+    "vocos": 0.25,
+    "dac_16": 1.125,
+    "dac_24": 6.875000000000001,
+    "dac_44": 0.25,
+    "encodec_12": 0.0,
+    "encodec_24": 0.0,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.25,
+    "hifigan_t5": 0.0,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": null,
+   "seen_mean": 0.4861111111111111,
+   "real_mean": -10.9634375,
+   "real_std": 0.7850850247544848
+  },
+  {
+   "step": 6000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 0.8750000000000001,
+    "dac_24": 4.0,
+    "dac_44": 0.0,
+    "encodec_12": 0.0,
+    "encodec_24": 0.0,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.125,
+    "hifigan_t5": 0.0,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": null,
+   "seen_mean": 0.2777777777777778,
+   "real_mean": -10.7865625,
+   "real_std": 0.7062438467652302
+  }
+ ]
+}

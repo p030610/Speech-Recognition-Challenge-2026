@@ -1,0 +1,185 @@
+### STAGE copies of the new training speech (6 generators per file)
+=== hifigan_t5: 375 new files, median lag 20.0, 17s ===
+=== sb_hifigan_16: 336 new files, median lag 643.0, 9s ===
+=== sb_hifigan_22: 338 new files, median lag 715.0, 13s ===
+=== sb_hifigan_lj: 353 new files, median lag 717.0, 12s ===
+=== encodec_6: 344 new files, median lag 0.0, 21s ===
+=== encodec_24: 338 new files, median lag 0.0, 22s ===
+=== dac_16: 347 new files, median lag -8.0, 14s ===
+=== dac_24: 338 new files, median lag -5.0, 21s ===
+=== dac_44: 354 new files, median lag 0.0, 28s ===
+=== mimi: 350 new files, median lag 0.0, 22s ===
+=== vocos_enc: 384 new files, median lag 0.0, 16s ===
+=== griffinlim: 352 new files, median lag -3.0, 9s ===
+=== univnet: 331 new files, median lag -13.0, 13s ===
+=== snac: 328 new files, median lag 0.0, 10s ===
+=== encodec_3: 366 new files, median lag 0.0, 21s ===
+=== encodec_12: 345 new files, median lag 0.0, 21s ===
+=== vocos_enc12: 342 new files, median lag 0.0, 14s ===
+### STAGE wavlm_v3
+[    1s] args {"tag": "wavlm_v3", "model": "microsoft/wavlm-large", "holdout": [], "only": [], "xsets": ["zx", "libri", "fl_ko"], "ood": ["ood_ko"], "steps": 6000, "bs": 16, "lr": 2e-05, "eval_every": 3000, "seed": 0, "paired": true, "mix": true, "aug": true}
+[    1s] train real files: 7500 | fake pairs per generator: {'vocos': 1500, 'dac_16': 2866, 'dac_24': 2860, 'dac_44': 2890, 'encodec_12': 2892, 'encodec_24': 2907, 'encodec_3': 2947, 'encodec_6': 2864, 'griffinlim': 2899, 'hifigan_t5': 2873, 'mimi': 2852, 'sb_hifigan_16': 2866, 'sb_hifigan_22': 2837, 'sb_hifigan_lj': 2910, 'snac': 2848, 'univnet': 2868, 'vocos_enc': 2965, 'vocos_enc12': 2918}
+[    1s] held-out (dev only): []
+[   27s] step 100/6000 loss 0.6581
+[   46s] step 200/6000 loss 0.6194
+[   65s] step 300/6000 loss 0.5940
+[   84s] step 400/6000 loss 0.5571
+[  103s] step 500/6000 loss 0.4233
+[  121s] step 600/6000 loss 0.4607
+[  140s] step 700/6000 loss 0.3840
+[  159s] step 800/6000 loss 0.3686
+[  178s] step 900/6000 loss 0.3133
+[  197s] step 1000/6000 loss 0.3298
+[  215s] step 1100/6000 loss 0.3064
+[  234s] step 1200/6000 loss 0.2707
+[  253s] step 1300/6000 loss 0.3323
+[  272s] step 1400/6000 loss 0.2831
+[  290s] step 1500/6000 loss 0.2731
+[  309s] step 1600/6000 loss 0.2775
+[  328s] step 1700/6000 loss 0.2554
+[  347s] step 1800/6000 loss 0.2911
+[  365s] step 1900/6000 loss 0.2683
+[  384s] step 2000/6000 loss 0.2612
+[  403s] step 2100/6000 loss 0.2506
+[  421s] step 2200/6000 loss 0.2686
+[  440s] step 2300/6000 loss 0.2683
+[  458s] step 2400/6000 loss 0.2221
+[  477s] step 2500/6000 loss 0.2342
+[  495s] step 2600/6000 loss 0.2074
+[  514s] step 2700/6000 loss 0.2135
+[  533s] step 2800/6000 loss 0.2261
+[  551s] step 2900/6000 loss 0.2503
+[  570s] step 3000/6000 loss 0.2230
+[  803s]   dev EER%  vocos 0.00  dac_16 0.00  dac_24 9.88  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  926s]   OOD ood_ko real: z median 1.65  p90 2.78  z>2 35.8%  z>3 7.5% | EER% vs own fakes: mean 1.76  dac_16 3.00  dac_24 23.00  dac_44 1.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.50  hifigan_t5 1.00  mimi 0.00  sb_hifigan_16 0.50  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 1.00
+[  926s]   step 3000: held-out mean - | seen mean 0.55
+[  945s] step 3100/6000 loss 0.2241
+[  963s] step 3200/6000 loss 0.2418
+[  982s] step 3300/6000 loss 0.2207
+[ 1000s] step 3400/6000 loss 0.2385
+[ 1018s] step 3500/6000 loss 0.2074
+[ 1037s] step 3600/6000 loss 0.1967
+[ 1055s] step 3700/6000 loss 0.2032
+[ 1074s] step 3800/6000 loss 0.2087
+[ 1092s] step 3900/6000 loss 0.2060
+[ 1110s] step 4000/6000 loss 0.2232
+[ 1129s] step 4100/6000 loss 0.2004
+[ 1147s] step 4200/6000 loss 0.2090
+[ 1166s] step 4300/6000 loss 0.2064
+[ 1185s] step 4400/6000 loss 0.1841
+[ 1203s] step 4500/6000 loss 0.1739
+[ 1222s] step 4600/6000 loss 0.1824
+[ 1241s] step 4700/6000 loss 0.2337
+[ 1259s] step 4800/6000 loss 0.1862
+[ 1278s] step 4900/6000 loss 0.1773
+[ 1296s] step 5000/6000 loss 0.2075
+[ 1315s] step 5100/6000 loss 0.1554
+[ 1333s] step 5200/6000 loss 0.1858
+[ 1352s] step 5300/6000 loss 0.2094
+[ 1370s] step 5400/6000 loss 0.1674
+[ 1389s] step 5500/6000 loss 0.1983
+[ 1407s] step 5600/6000 loss 0.1745
+[ 1426s] step 5700/6000 loss 0.1802
+[ 1444s] step 5800/6000 loss 0.1742
+[ 1463s] step 5900/6000 loss 0.1729
+[ 1481s] step 6000/6000 loss 0.1482
+[ 1719s]   dev EER%  vocos 0.00  dac_16 0.00  dac_24 7.62  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.50  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1845s]   OOD ood_ko real: z median 1.55  p90 2.82  z>2 35.0%  z>3 7.2% | EER% vs own fakes: mean 1.68  dac_16 2.75  dac_24 23.00  dac_44 0.50  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.50  hifigan_t5 0.75  mimi 0.00  sb_hifigan_16 0.50  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.50
+[ 1845s]   step 6000: held-out mean - | seen mean 0.45
+[ 1846s] === DONE wavlm_v3 ===
+### STAGE xlsr_v3
+[    1s] args {"tag": "xlsr_v3", "model": "facebook/wav2vec2-xls-r-300m", "holdout": [], "only": [], "xsets": ["zx", "libri", "fl_ko"], "ood": ["ood_ko"], "steps": 6000, "bs": 16, "lr": 2e-05, "eval_every": 3000, "seed": 0, "paired": true, "mix": true, "aug": true}
+[    1s] train real files: 7500 | fake pairs per generator: {'vocos': 1500, 'dac_16': 2866, 'dac_24': 2860, 'dac_44': 2890, 'encodec_12': 2892, 'encodec_24': 2907, 'encodec_3': 2947, 'encodec_6': 2864, 'griffinlim': 2899, 'hifigan_t5': 2873, 'mimi': 2852, 'sb_hifigan_16': 2866, 'sb_hifigan_22': 2837, 'sb_hifigan_lj': 2910, 'snac': 2848, 'univnet': 2868, 'vocos_enc': 2965, 'vocos_enc12': 2918}
+[    1s] held-out (dev only): []
+[   23s] step 100/6000 loss 0.6873
+[   40s] step 200/6000 loss 0.6343
+[   56s] step 300/6000 loss 0.5176
+[   73s] step 400/6000 loss 0.6748
+[   89s] step 500/6000 loss 0.4853
+[  105s] step 600/6000 loss 0.4878
+[  121s] step 700/6000 loss 0.4431
+[  138s] step 800/6000 loss 0.3913
+[  155s] step 900/6000 loss 0.3236
+[  171s] step 1000/6000 loss 0.3635
+[  188s] step 1100/6000 loss 0.3298
+[  205s] step 1200/6000 loss 0.3350
+[  221s] step 1300/6000 loss 0.3825
+[  238s] step 1400/6000 loss 0.3059
+[  254s] step 1500/6000 loss 0.3099
+[  271s] step 1600/6000 loss 0.2977
+[  287s] step 1700/6000 loss 0.2898
+[  304s] step 1800/6000 loss 0.2890
+[  321s] step 1900/6000 loss 0.2949
+[  337s] step 2000/6000 loss 0.2688
+[  354s] step 2100/6000 loss 0.3044
+[  370s] step 2200/6000 loss 0.2438
+[  386s] step 2300/6000 loss 0.2653
+[  403s] step 2400/6000 loss 0.2363
+[  419s] step 2500/6000 loss 0.2411
+[  435s] step 2600/6000 loss 0.2512
+[  451s] step 2700/6000 loss 0.2492
+[  468s] step 2800/6000 loss 0.2530
+[  484s] step 2900/6000 loss 0.2561
+[  500s] step 3000/6000 loss 0.2243
+[  653s]   dev EER%  vocos 0.00  dac_16 0.00  dac_24 12.12  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  734s]   OOD ood_ko real: z median 2.64  p90 3.81  z>2 87.5%  z>3 30.0% | EER% vs own fakes: mean 1.09  dac_16 0.50  dac_24 17.50  dac_44 0.50  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  734s]   step 3000: held-out mean - | seen mean 0.67
+[  750s] step 3100/6000 loss 0.2138
+[  766s] step 3200/6000 loss 0.2248
+[  782s] step 3300/6000 loss 0.2010
+[  798s] step 3400/6000 loss 0.2183
+[  814s] step 3500/6000 loss 0.2547
+[  829s] step 3600/6000 loss 0.2117
+[  845s] step 3700/6000 loss 0.2167
+[  862s] step 3800/6000 loss 0.2124
+[  877s] step 3900/6000 loss 0.2044
+[  893s] step 4000/6000 loss 0.2202
+[  909s] step 4100/6000 loss 0.2043
+[  925s] step 4200/6000 loss 0.1868
+[  942s] step 4300/6000 loss 0.1870
+[  958s] step 4400/6000 loss 0.2109
+[  973s] step 4500/6000 loss 0.1545
+[  989s] step 4600/6000 loss 0.1803
+[ 1005s] step 4700/6000 loss 0.1857
+[ 1021s] step 4800/6000 loss 0.1884
+[ 1037s] step 4900/6000 loss 0.1829
+[ 1053s] step 5000/6000 loss 0.2132
+[ 1070s] step 5100/6000 loss 0.1590
+[ 1085s] step 5200/6000 loss 0.1638
+[ 1101s] step 5300/6000 loss 0.2103
+[ 1117s] step 5400/6000 loss 0.1981
+[ 1133s] step 5500/6000 loss 0.1783
+[ 1149s] step 5600/6000 loss 0.1509
+[ 1165s] step 5700/6000 loss 0.1638
+[ 1181s] step 5800/6000 loss 0.1528
+[ 1197s] step 5900/6000 loss 0.1717
+[ 1213s] step 6000/6000 loss 0.1553
+[ 1369s]   dev EER%  vocos 0.00  dac_16 0.00  dac_24 8.75  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.25  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1453s]   OOD ood_ko real: z median 2.75  p90 3.84  z>2 87.5%  z>3 37.2% | EER% vs own fakes: mean 1.12  dac_16 1.00  dac_24 17.75  dac_44 0.25  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1453s]   step 6000: held-out mean - | seen mean 0.50
+[ 1454s] === DONE xlsr_v3 ===
+### STAGE final scoring (variant chosen on the check set, then one pass over Eval)
+scored with wavlm_v3
+scored with xlsr_v3
+=== check set EER% ssl       mean 1.15 | dac_16 1.50  dac_24 17.00  dac_44 0.50  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.50  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+=== check set EER% ssl+spec  mean 1.26 | dac_16 9.00  dac_24 12.50  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+=== chosen on the check set: ssl ===
+=== wrote 1371 eval scores -> /workspace/kdf/scores_hellcat_v3.csv ===
+### STAGE evaluate.py
+{
+ "n_eval": 1371,
+ "missing": 0,
+ "EER": 0.03446389496717724,
+ "EER_by_generator": {
+  "bigvgan": 0.045951859956236324,
+  "vocos": 0.0
+ },
+ "EER_seen": 0.0,
+ "EER_unseen": 0.045951859956236324,
+ "system": "Hellcat v3"
+}
+
+| System | EER (all) | EER seen | EER unseen | bigvgan | vocos |
+| Hellcat v3 | 3.45 | 0.00 | 4.60 | 4.60 | 0.00 |
+### ALL DONE
+EXIT 0

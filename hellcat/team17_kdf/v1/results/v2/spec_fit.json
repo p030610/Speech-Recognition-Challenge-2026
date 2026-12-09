@@ -1,0 +1,26 @@
+{
+ "kind": "gb",
+ "features": "all3",
+ "dev_real_mean": -3.873300318083245,
+ "dev_real_std": 1.6014721824972635,
+ "dev_eer": {
+  "vocos": 0.5,
+  "dac_16": 0.75,
+  "dac_24": 0.5,
+  "dac_44": 0.0,
+  "encodec_12": 0.0,
+  "encodec_24": 0.0,
+  "encodec_3": 0.0,
+  "encodec_6": 0.0,
+  "griffinlim": 24.5,
+  "hifigan_t5": 0.25,
+  "mimi": 0.0,
+  "sb_hifigan_16": 0.75,
+  "sb_hifigan_22": 0.0,
+  "sb_hifigan_lj": 0.25,
+  "snac": 0.0,
+  "univnet": 0.0,
+  "vocos_enc": 0.0,
+  "vocos_enc12": 0.0
+ }
+}

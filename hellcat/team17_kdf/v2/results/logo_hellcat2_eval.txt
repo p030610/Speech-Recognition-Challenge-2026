@@ -1,0 +1,32 @@
+eval, % mean over 3 seeds [min,max]; generators: ['knnvc', 'mms_tts_kor', 'openvoice_v2', 'qwen3_tts', 'xtts_v2']
+
+--- threshold rule: eer_on_seen ---
+held-out generator    miss when held out   miss when in training        EER held out        FA Zeroth c0     FA Zeroth vocos        FA FLEURS c0     FA FLEURS vocos
+knnvc                0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.8 [  1.6,  2.0]   3.7 [  3.2,  4.1]  15.7 [ 11.9, 20.1]  99.5 [ 99.5, 99.5]  82.7 [ 80.6, 83.8]
+mms_tts_kor          0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.1 [  0.9,  1.5]   2.2 [  1.7,  2.9]  15.6 [ 11.3, 19.5]  98.9 [ 98.7, 99.2]  72.3 [ 69.4, 74.9]
+openvoice_v2         0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.4 [  0.9,  1.7]   2.8 [  1.7,  3.5]   7.2 [  4.1, 10.8]  99.4 [ 99.2, 99.5]  66.0 [ 63.4, 70.9]
+qwen3_tts            2.0 [  1.5,  2.9]       0.0 [  0.0,  0.0]   2.9 [  2.6,  3.3]   3.8 [  3.8,  3.8]  79.1 [ 77.0, 82.0] 100.0 [100.0,100.0] 100.0 [100.0,100.0]
+xtts_v2              0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   0.8 [  0.4,  1.2]   1.6 [  0.9,  2.3]  12.3 [ 10.5, 15.7]  99.2 [ 98.7, 99.5]  71.7 [ 70.4, 73.6]
+mean over held-out generators 0.4   worst 2.0
+95% bootstrap interval of the held-out miss rate (speakers resampled, seeds averaged): knnvc [0.0, 0.0]  mms_tts_kor [0.0, 0.0]  openvoice_v2 [0.0, 0.0]  qwen3_tts [0.3, 4.2]  xtts_v2 [0.0, 0.0]
+
+--- threshold rule: anchored_real+rendered ---
+held-out generator    miss when held out   miss when in training        EER held out        FA Zeroth c0     FA Zeroth vocos        FA FLEURS c0     FA FLEURS vocos
+knnvc                0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.8 [  1.6,  2.0]   3.7 [  3.2,  4.1]  15.7 [ 11.9, 20.1]  99.5 [ 99.5, 99.5]  82.7 [ 80.6, 83.8]
+mms_tts_kor          0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.1 [  0.9,  1.5]   2.2 [  1.7,  2.9]  15.6 [ 11.3, 19.5]  98.9 [ 98.7, 99.2]  72.3 [ 69.4, 74.9]
+openvoice_v2         0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.4 [  0.9,  1.7]   2.8 [  1.7,  3.5]   7.2 [  4.1, 10.8]  99.4 [ 99.2, 99.5]  66.0 [ 63.4, 70.9]
+qwen3_tts            2.0 [  1.5,  2.9]       0.0 [  0.0,  0.0]   2.9 [  2.6,  3.3]   3.8 [  3.8,  3.8]  79.1 [ 77.0, 82.0] 100.0 [100.0,100.0] 100.0 [100.0,100.0]
+xtts_v2              0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   0.8 [  0.4,  1.2]   1.6 [  0.9,  2.3]  12.3 [ 10.5, 15.7]  99.2 [ 98.7, 99.5]  71.7 [ 70.4, 73.6]
+mean over held-out generators 0.4   worst 2.0
+95% bootstrap interval of the held-out miss rate (speakers resampled, seeds averaged): knnvc [0.0, 0.0]  mms_tts_kor [0.0, 0.0]  openvoice_v2 [0.0, 0.0]  qwen3_tts [0.3, 4.2]  xtts_v2 [0.0, 0.0]
+
+--- threshold rule: anchored_on_real ---
+held-out generator    miss when held out   miss when in training        EER held out        FA Zeroth c0     FA Zeroth vocos        FA FLEURS c0     FA FLEURS vocos
+knnvc                0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.8 [  1.6,  2.0]   5.9 [  4.4,  7.0]  25.1 [ 15.7, 29.9]  99.6 [ 99.5, 99.7]  87.4 [ 82.5, 91.9]
+mms_tts_kor          0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.1 [  0.9,  1.5]   5.0 [  2.6,  6.7]  27.9 [ 17.2, 36.9]  99.6 [ 99.5, 99.7]  79.8 [ 74.1, 85.9]
+openvoice_v2         0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   1.4 [  0.9,  1.7]   4.2 [  2.3,  5.2]  11.3 [  5.2, 16.3]  99.6 [ 99.5, 99.7]  70.7 [ 67.5, 75.4]
+qwen3_tts            1.7 [  1.5,  2.0]       0.0 [  0.0,  0.0]   2.9 [  2.6,  3.3]   3.8 [  3.8,  3.8]  79.6 [ 78.2, 82.0] 100.0 [100.0,100.0] 100.0 [100.0,100.0]
+xtts_v2              0.0 [  0.0,  0.0]       0.0 [  0.0,  0.0]   0.8 [  0.4,  1.2]   4.9 [  2.6,  7.3]  27.0 [ 19.5, 34.6]  99.7 [ 99.7, 99.7]  80.9 [ 75.1, 87.7]
+mean over held-out generators 0.3   worst 1.7
+95% bootstrap interval of the held-out miss rate (speakers resampled, seeds averaged): knnvc [0.0, 0.0]  mms_tts_kor [0.0, 0.0]  openvoice_v2 [0.0, 0.0]  qwen3_tts [0.3, 3.6]  xtts_v2 [0.0, 0.0]
+-> hellcat_data\t17v2\work\results\logo_hellcat2_eval.json

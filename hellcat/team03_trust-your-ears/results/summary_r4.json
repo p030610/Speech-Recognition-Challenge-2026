@@ -1,0 +1,15 @@
+{
+ "model": "logreg_C1",
+ "threshold": 0.7,
+ "train_cv_cer": 1.0592627158189454,
+ "train_base": 1.6472235184321045,
+ "eval_base": 1.950895083966081,
+ "eval_cer": 1.1694285872637589,
+ "features": [
+  "am_w_ft_b",
+  "am_w_turbo_ft",
+  "lm_kanana",
+  "lm_midm"
+ ],
+ "sensevoice": true
+}

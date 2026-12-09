@@ -1,0 +1,119 @@
+{
+ "args": {
+  "tag": "wavlm_logo_hifigan",
+  "model": "microsoft/wavlm-large",
+  "holdout": [
+   "hifigan_t5",
+   "sb_hifigan_16",
+   "sb_hifigan_22",
+   "sb_hifigan_lj"
+  ],
+  "only": [],
+  "steps": 2000,
+  "bs": 16,
+  "lr": 2e-05,
+  "eval_every": 500,
+  "seed": 0
+ },
+ "train_gens": [
+  "vocos",
+  "dac_16",
+  "dac_24",
+  "dac_44",
+  "encodec_24",
+  "encodec_6",
+  "griffinlim",
+  "mimi",
+  "vocos_enc"
+ ],
+ "hist": [
+  {
+   "step": 500,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 8.0,
+    "dac_24": 14.000000000000002,
+    "dac_44": 1.25,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.75,
+    "hifigan_t5": 2.5,
+    "mimi": 0.0,
+    "sb_hifigan_16": 2.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.625,
+    "vocos_enc": 0.25
+   },
+   "held_mean": 1.28125,
+   "seen_mean": 2.6944444444444446,
+   "real_mean": -8.579453125,
+   "real_std": 0.5618296298336217
+  },
+  {
+   "step": 1000,
+   "dev": {
+    "vocos": 0.25,
+    "dac_16": 2.25,
+    "dac_24": 7.75,
+    "dac_44": 0.125,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.25,
+    "hifigan_t5": 0.375,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.75,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 0.28125,
+   "seen_mean": 1.1805555555555556,
+   "real_mean": -11.94171875,
+   "real_std": 0.6962593798459289
+  },
+  {
+   "step": 1500,
+   "dev": {
+    "vocos": 0.25,
+    "dac_16": 1.25,
+    "dac_24": 4.25,
+    "dac_44": 0.25,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.125,
+    "hifigan_t5": 0.25,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.25,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 0.125,
+   "seen_mean": 0.6805555555555556,
+   "real_mean": -12.51921875,
+   "real_std": 0.7614566215638534
+  },
+  {
+   "step": 2000,
+   "dev": {
+    "vocos": 0.25,
+    "dac_16": 1.125,
+    "dac_24": 4.5,
+    "dac_44": 0.0,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.0,
+    "hifigan_t5": 0.25,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.25,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 0.125,
+   "seen_mean": 0.6527777777777778,
+   "real_mean": -14.5171875,
+   "real_std": 0.8361681924671316
+  }
+ ]
+}

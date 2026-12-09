@@ -1,0 +1,8 @@
+{
+ "system": "Hellcat",
+ "model": "Qwen/Qwen3-ASR-1.7B (fine-tuned)",
+ "prompt": false,
+ "device": "cuda",
+ "n": 436,
+ "note": "Qwen3-ASR-1.7B LoRA fine-tuned on our own TTS-synthesized numeric sentences (no overlap with the benchmark sentences) + FLEURS ko train; benchmark audio/answers and FLEURS dev/test not used for training"
+}

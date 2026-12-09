@@ -1,0 +1,12 @@
+{
+ "n_eval": 1371,
+ "missing": 0,
+ "EER": 0.15043763676148797,
+ "EER_by_generator": {
+  "bigvgan": 0.19693654266958424,
+  "vocos": 0.0
+ },
+ "EER_seen": 0.0,
+ "EER_unseen": 0.19693654266958424,
+ "system": "Hellcat v2"
+}

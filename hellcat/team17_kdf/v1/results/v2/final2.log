@@ -1,0 +1,140 @@
+### STAGE wavlm_all2
+[    0s] args {"tag": "wavlm_all2", "model": "microsoft/wavlm-large", "holdout": [], "only": [], "steps": 6000, "bs": 16, "lr": 2e-05, "eval_every": 3000, "seed": 0, "paired": true, "mix": true}
+[    0s] train generators: {'real': 1500, 'vocos': 1500, 'dac_16': 1500, 'dac_24': 1500, 'dac_44': 1500, 'encodec_12': 1500, 'encodec_24': 1500, 'encodec_3': 1500, 'encodec_6': 1500, 'griffinlim': 1500, 'hifigan_t5': 1500, 'mimi': 1500, 'sb_hifigan_16': 1500, 'sb_hifigan_22': 1500, 'sb_hifigan_lj': 1500, 'snac': 1500, 'univnet': 1500, 'vocos_enc': 1500, 'vocos_enc12': 1500}
+[    0s] held-out (dev only): []
+[   22s] step 100/6000 loss 0.6688
+[   37s] step 200/6000 loss 0.5939
+[   53s] step 300/6000 loss 0.6051
+[   68s] step 400/6000 loss 0.4516
+[   83s] step 500/6000 loss 0.3505
+[   99s] step 600/6000 loss 0.3074
+[  115s] step 700/6000 loss 0.2527
+[  138s] step 800/6000 loss 0.2982
+[  161s] step 900/6000 loss 0.2496
+[  184s] step 1000/6000 loss 0.2531
+[  207s] step 1100/6000 loss 0.2013
+[  231s] step 1200/6000 loss 0.2347
+[  254s] step 1300/6000 loss 0.2028
+[  276s] step 1400/6000 loss 0.2285
+[  298s] step 1500/6000 loss 0.2363
+[  320s] step 1600/6000 loss 0.2004
+[  341s] step 1700/6000 loss 0.1945
+[  363s] step 1800/6000 loss 0.1759
+[  384s] step 1900/6000 loss 0.1889
+[  406s] step 2000/6000 loss 0.1807
+[  427s] step 2100/6000 loss 0.1610
+[  448s] step 2200/6000 loss 0.1647
+[  470s] step 2300/6000 loss 0.1646
+[  491s] step 2400/6000 loss 0.1754
+[  513s] step 2500/6000 loss 0.1735
+[  532s] step 2600/6000 loss 0.1786
+[  552s] step 2700/6000 loss 0.1646
+[  570s] step 2800/6000 loss 0.1378
+[  585s] step 2900/6000 loss 0.1403
+[  603s] step 3000/6000 loss 0.1103
+[  839s]   dev EER%  vocos 0.50  dac_16 1.00  dac_24 4.62  dac_44 0.25  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 1.25  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  839s]   step 3000: held-out mean - | seen mean 0.42
+[  854s] step 3100/6000 loss 0.1474
+[  869s] step 3200/6000 loss 0.1807
+[  883s] step 3300/6000 loss 0.1368
+[  899s] step 3400/6000 loss 0.1300
+[  914s] step 3500/6000 loss 0.1253
+[  929s] step 3600/6000 loss 0.1204
+[  944s] step 3700/6000 loss 0.1292
+[  959s] step 3800/6000 loss 0.1143
+[  974s] step 3900/6000 loss 0.1258
+[  989s] step 4000/6000 loss 0.1150
+[ 1004s] step 4100/6000 loss 0.1005
+[ 1019s] step 4200/6000 loss 0.1071
+[ 1033s] step 4300/6000 loss 0.1203
+[ 1048s] step 4400/6000 loss 0.1082
+[ 1063s] step 4500/6000 loss 0.0706
+[ 1078s] step 4600/6000 loss 0.0992
+[ 1093s] step 4700/6000 loss 0.1249
+[ 1108s] step 4800/6000 loss 0.0873
+[ 1123s] step 4900/6000 loss 0.1415
+[ 1138s] step 5000/6000 loss 0.0952
+[ 1153s] step 5100/6000 loss 0.1308
+[ 1171s] step 5200/6000 loss 0.0722
+[ 1186s] step 5300/6000 loss 0.0867
+[ 1200s] step 5400/6000 loss 0.0916
+[ 1215s] step 5500/6000 loss 0.0849
+[ 1230s] step 5600/6000 loss 0.0861
+[ 1246s] step 5700/6000 loss 0.0964
+[ 1260s] step 5800/6000 loss 0.0684
+[ 1275s] step 5900/6000 loss 0.0940
+[ 1290s] step 6000/6000 loss 0.1030
+[ 1526s]   dev EER%  vocos 0.25  dac_16 1.00  dac_24 3.75  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.88  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1526s]   step 6000: held-out mean - | seen mean 0.33
+[ 1526s] === DONE wavlm_all2 ===
+### STAGE xlsr_all2
+[    0s] args {"tag": "xlsr_all2", "model": "facebook/wav2vec2-xls-r-300m", "holdout": [], "only": [], "steps": 6000, "bs": 16, "lr": 2e-05, "eval_every": 3000, "seed": 0, "paired": true, "mix": true}
+[    0s] train generators: {'real': 1500, 'vocos': 1500, 'dac_16': 1500, 'dac_24': 1500, 'dac_44': 1500, 'encodec_12': 1500, 'encodec_24': 1500, 'encodec_3': 1500, 'encodec_6': 1500, 'griffinlim': 1500, 'hifigan_t5': 1500, 'mimi': 1500, 'sb_hifigan_16': 1500, 'sb_hifigan_22': 1500, 'sb_hifigan_lj': 1500, 'snac': 1500, 'univnet': 1500, 'vocos_enc': 1500, 'vocos_enc12': 1500}
+[    0s] held-out (dev only): []
+[   19s] step 100/6000 loss 0.6856
+[   32s] step 200/6000 loss 0.6038
+[   45s] step 300/6000 loss 0.5112
+[   58s] step 400/6000 loss 0.4497
+[   71s] step 500/6000 loss 0.4394
+[   84s] step 600/6000 loss 0.5221
+[   97s] step 700/6000 loss 0.3093
+[  110s] step 800/6000 loss 0.4102
+[  123s] step 900/6000 loss 0.2983
+[  136s] step 1000/6000 loss 0.2209
+[  149s] step 1100/6000 loss 0.2399
+[  162s] step 1200/6000 loss 0.2580
+[  174s] step 1300/6000 loss 0.2920
+[  187s] step 1400/6000 loss 0.2312
+[  200s] step 1500/6000 loss 0.2881
+[  213s] step 1600/6000 loss 0.2465
+[  226s] step 1700/6000 loss 0.1505
+[  239s] step 1800/6000 loss 0.2215
+[  252s] step 1900/6000 loss 0.2361
+[  265s] step 2000/6000 loss 0.2236
+[  278s] step 2100/6000 loss 0.2061
+[  291s] step 2200/6000 loss 0.1828
+[  303s] step 2300/6000 loss 0.1916
+[  316s] step 2400/6000 loss 0.2216
+[  329s] step 2500/6000 loss 0.1527
+[  342s] step 2600/6000 loss 0.2247
+[  354s] step 2700/6000 loss 0.1583
+[  367s] step 2800/6000 loss 0.1570
+[  379s] step 2900/6000 loss 0.1429
+[  390s] step 3000/6000 loss 0.1466
+[  543s]   dev EER%  vocos 0.25  dac_16 1.12  dac_24 6.88  dac_44 0.25  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.25  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  543s]   step 3000: held-out mean - | seen mean 0.49
+[  555s] step 3100/6000 loss 0.1432
+[  567s] step 3200/6000 loss 0.1687
+[  579s] step 3300/6000 loss 0.1725
+[  590s] step 3400/6000 loss 0.1613
+[  602s] step 3500/6000 loss 0.1894
+[  614s] step 3600/6000 loss 0.1642
+[  626s] step 3700/6000 loss 0.1597
+[  637s] step 3800/6000 loss 0.1368
+[  649s] step 3900/6000 loss 0.1910
+[  661s] step 4000/6000 loss 0.1573
+[  674s] step 4100/6000 loss 0.1050
+[  686s] step 4200/6000 loss 0.1305
+[  699s] step 4300/6000 loss 0.1938
+[  712s] step 4400/6000 loss 0.1113
+[  724s] step 4500/6000 loss 0.1116
+[  737s] step 4600/6000 loss 0.1023
+[  749s] step 4700/6000 loss 0.1080
+[  762s] step 4800/6000 loss 0.1266
+[  774s] step 4900/6000 loss 0.1137
+[  787s] step 5000/6000 loss 0.1071
+[  800s] step 5100/6000 loss 0.1103
+[  811s] step 5200/6000 loss 0.0777
+[  822s] step 5300/6000 loss 0.1065
+[  834s] step 5400/6000 loss 0.1091
+[  846s] step 5500/6000 loss 0.0860
+[  858s] step 5600/6000 loss 0.0776
+[  869s] step 5700/6000 loss 0.0961
+[  881s] step 5800/6000 loss 0.0868
+[  893s] step 5900/6000 loss 0.0702
+[  904s] step 6000/6000 loss 0.0861
+[ 1062s]   dev EER%  vocos 0.00  dac_16 0.88  dac_24 4.00  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.12  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1062s]   step 6000: held-out mean - | seen mean 0.28
+[ 1062s] === DONE xlsr_all2 ===
+### ALL DONE
+EXIT 0

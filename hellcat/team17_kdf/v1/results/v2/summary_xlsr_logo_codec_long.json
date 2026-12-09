@@ -1,0 +1,117 @@
+{
+ "args": {
+  "tag": "xlsr_logo_codec_long",
+  "model": "facebook/wav2vec2-xls-r-300m",
+  "holdout": [
+   "dac_16",
+   "dac_24",
+   "dac_44",
+   "mimi"
+  ],
+  "only": [],
+  "steps": 6000,
+  "bs": 16,
+  "lr": 2e-05,
+  "eval_every": 2000,
+  "seed": 0
+ },
+ "train_gens": [
+  "vocos",
+  "encodec_12",
+  "encodec_24",
+  "encodec_3",
+  "encodec_6",
+  "griffinlim",
+  "hifigan_t5",
+  "sb_hifigan_16",
+  "sb_hifigan_22",
+  "sb_hifigan_lj",
+  "snac",
+  "univnet",
+  "vocos_enc",
+  "vocos_enc12"
+ ],
+ "hist": [
+  {
+   "step": 2000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 19.125,
+    "dac_24": 33.125,
+    "dac_44": 15.75,
+    "encodec_12": 0.25,
+    "encodec_24": 0.75,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.625,
+    "hifigan_t5": 0.25,
+    "mimi": 1.125,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": 17.28125,
+   "seen_mean": 0.13392857142857142,
+   "real_mean": -19.53109375,
+   "real_std": 0.9711160496232866
+  },
+  {
+   "step": 4000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 9.625,
+    "dac_24": 27.625,
+    "dac_44": 7.125000000000001,
+    "encodec_12": 0.0,
+    "encodec_24": 0.0,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.0,
+    "hifigan_t5": 0.0,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": 11.09375,
+   "seen_mean": 0.0,
+   "real_mean": -18.40359375,
+   "real_std": 0.7800821114382366
+  },
+  {
+   "step": 6000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 10.875,
+    "dac_24": 30.25,
+    "dac_44": 8.875,
+    "encodec_12": 0.0,
+    "encodec_24": 0.0,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.0,
+    "hifigan_t5": 0.0,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": 12.5,
+   "seen_mean": 0.0,
+   "real_mean": -20.0153125,
+   "real_std": 0.8312969324156982
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+pivot-nllb-200-distilled-1.3B-nllb-nllb-200-distilled-1.3B-seamless: 149 s
+pivot-nllb-200-distilled-1.3B-nllb-nllb-200-distilled-1.3B-seamless en | CER 0.0780 | BLEU 19.41 | chrF++ 43.17 | n 299/300
+pivot-nllb-200-distilled-1.3B-nllb-nllb-200-distilled-1.3B-seamless ko | CER 0.0787 | BLEU 4.17 | chrF++ 20.90 | n 300/300

@@ -1,0 +1,208 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[  330s] === A1 whisper zero-shot (digit-free): train 2.636 | eval 4.051 ===
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.30it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.30it/s]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.30it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[  505s] === A2 qwen zero-shot: train 3.640 | eval 4.168 ===
+[  505s] whisper fold 0 (batch 8)
+/workspace/hc/venv/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+[W1128 08:05:19.800031401 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 145817600, total: 33668988928).
+[W1128 08:05:19.874384148 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 22085632, total: 33668988928).
+[W1128 08:05:19.874523486 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 22085632, total: 33668988928).
+[  510s] whisper LoRA: out of memory at batch 8, retrying with 4
+[  564s]   epoch 1/6 loss 0.3062 (49s)
+[  612s]   epoch 2/6 loss 0.1570 (97s)
+[  660s]   epoch 3/6 loss 0.1189 (146s)
+[  709s]   epoch 4/6 loss 0.0916 (194s)
+[  756s]   epoch 5/6 loss 0.0703 (242s)
+[  805s]   epoch 6/6 loss 0.0799 (291s)
+[W1128 08:10:15.123773796 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 135331840, total: 33668988928).
+[  873s]   fold 0 held-out CER so far: 2.761
+[  873s] whisper fold 1 (batch 4)
+[  926s]   epoch 1/6 loss 0.3246 (49s)
+[  975s]   epoch 2/6 loss 0.1770 (98s)
+[ 1025s]   epoch 3/6 loss 0.1015 (147s)
+[ 1074s]   epoch 4/6 loss 0.0848 (196s)
+[ 1122s]   epoch 5/6 loss 0.0860 (245s)
+[ 1171s]   epoch 6/6 loss 0.0724 (294s)
+[W1128 08:16:21.350630982 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 64028672, total: 33668988928).
+[ 1240s]   fold 1 held-out CER so far: 2.249
+[ 1240s] whisper fold 2 (batch 4)
+[ 1293s]   epoch 1/6 loss 0.3109 (49s)
+[ 1342s]   epoch 2/6 loss 0.1508 (98s)
+[ 1391s]   epoch 3/6 loss 0.1151 (147s)
+[ 1440s]   epoch 4/6 loss 0.0855 (196s)
+[ 1489s]   epoch 5/6 loss 0.0729 (245s)
+[ 1538s]   epoch 6/6 loss 0.0721 (294s)
+[W1128 08:22:28.818116860 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 43057152, total: 33668988928).
+[ 1608s]   fold 2 held-out CER so far: 2.553
+[ 1608s] whisper fold 3 (batch 4)
+[ 1661s]   epoch 1/6 loss 0.3260 (48s)
+[ 1709s]   epoch 2/6 loss 0.1688 (97s)
+[ 1758s]   epoch 3/6 loss 0.1178 (146s)
+[ 1807s]   epoch 4/6 loss 0.0857 (195s)
+[ 1856s]   epoch 5/6 loss 0.0809 (243s)
+[ 1904s]   epoch 6/6 loss 0.0683 (291s)
+[W1128 08:28:34.601519556 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 116457472, total: 33668988928).
+[ 1967s]   fold 3 held-out CER so far: 2.407
+[ 1967s] whisper fold 4 (batch 4)
+[ 2019s]   epoch 1/6 loss 0.3268 (47s)
+[ 2068s]   epoch 2/6 loss 0.1699 (96s)
+[ 2117s]   epoch 3/6 loss 0.1136 (145s)
+[ 2165s]   epoch 4/6 loss 0.0861 (194s)
+[ 2214s]   epoch 5/6 loss 0.0791 (242s)
+[ 2262s]   epoch 6/6 loss 0.0770 (291s)
+[W1128 08:34:32.393832587 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 129040384, total: 33668988928).
+[ 2333s]   fold 4 held-out CER so far: 2.198
+[ 2333s] whisper full-train
+[ 2398s]   epoch 1/6 loss 0.3081 (61s)
+[ 2459s]   epoch 2/6 loss 0.1622 (122s)
+[ 2518s]   epoch 3/6 loss 0.1097 (181s)
+[ 2579s]   epoch 4/6 loss 0.0841 (242s)
+[ 2639s]   epoch 5/6 loss 0.0757 (302s)
+[ 2700s]   epoch 6/6 loss 0.0736 (363s)
+[W1128 08:41:50.009998816 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 141623296, total: 33668988928).
+[ 2985s] === B whisper LoRA (train=out-of-fold): train 2.198 | eval 2.516 ===
+[ 2985s] qwen fold 0 (8, 1)
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 19313.76it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 3134s]   fold 0 held-out CER so far: 4.563
+[ 3135s] qwen fold 1 (8, 1)
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 29888.15it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 3283s]   fold 1 held-out CER so far: 4.070
+[ 3284s] qwen fold 2 (8, 1)
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 25394.37it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 3433s]   fold 2 held-out CER so far: 3.849
+[ 3433s] qwen fold 3 (8, 1)
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 73584.28it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 3582s]   fold 3 held-out CER so far: 3.599
+[ 3582s] qwen fold 4 (8, 1)
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 68478.43it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 3730s]   fold 4 held-out CER so far: 3.350
+[ 3730s] qwen full-train
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 75915.00it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 3956s] === C qwen fine-tuned (train=out-of-fold): train 3.350 | eval 3.835 ===
+[ 3956s] === D single candidates (train | eval) ===
+[ 3956s] === w_nd: 2.590 | 4.024 ===
+[ 3956s] === q: 2.357 | 2.943 ===
+[ 3957s] === draft: 6.538 | 7.743 ===
+[ 3957s] === w_ft: 2.198 | 2.516 ===
+[ 3957s] === q_ft: 2.963 | 3.514 ===
+[ 3973s] === D tuned on train: 1.811 mode=rover weights={'w_nd': 0.5, 'q': 2.0, 'draft': 1.0, 'w_ft': 2.0, 'q_ft': 1.0} ===
+[ 3973s] === FINAL eval micro CER: 2.2280 ===
+[ 3974s] === official scorer: ['"primary_metric": "micro_cer",'] ===
+[ 3974s] === ALL DONE ===
+EXIT 0

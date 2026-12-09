@@ -1,0 +1,11 @@
+{
+ "tags": [
+  "wavlm_v3",
+  "xlsr_v3"
+ ],
+ "choice": "ssl",
+ "check_set_eer": {
+  "ssl": 1.1470588235294117,
+  "ssl+spec": 1.2647058823529411
+ }
+}

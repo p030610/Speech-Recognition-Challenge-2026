@@ -1,0 +1,92 @@
+{
+ "args": {
+  "tag": "wavlm_logo_codec_pm",
+  "model": "microsoft/wavlm-large",
+  "holdout": [
+   "dac_16",
+   "dac_24",
+   "dac_44",
+   "mimi"
+  ],
+  "only": [],
+  "steps": 4000,
+  "bs": 16,
+  "lr": 2e-05,
+  "eval_every": 2000,
+  "seed": 0,
+  "paired": true,
+  "mix": true
+ },
+ "train_gens": [
+  "vocos",
+  "encodec_12",
+  "encodec_24",
+  "encodec_3",
+  "encodec_6",
+  "griffinlim",
+  "hifigan_t5",
+  "sb_hifigan_16",
+  "sb_hifigan_22",
+  "sb_hifigan_lj",
+  "snac",
+  "univnet",
+  "vocos_enc",
+  "vocos_enc12"
+ ],
+ "hist": [
+  {
+   "step": 2000,
+   "dev": {
+    "vocos": 0.25,
+    "dac_16": 6.875000000000001,
+    "dac_24": 28.500000000000004,
+    "dac_44": 3.0,
+    "encodec_12": 0.0,
+    "encodec_24": 0.0,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.25,
+    "hifigan_t5": 0.0,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": 9.593750000000002,
+   "seen_mean": 0.03571428571428571,
+   "real_mean": -8.82890625,
+   "real_std": 0.4375606821755555
+  },
+  {
+   "step": 4000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 6.625,
+    "dac_24": 28.374999999999993,
+    "dac_44": 2.25,
+    "encodec_12": 0.0,
+    "encodec_24": 0.0,
+    "encodec_3": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.25,
+    "hifigan_t5": 0.0,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "snac": 0.0,
+    "univnet": 0.0,
+    "vocos_enc": 0.0,
+    "vocos_enc12": 0.0
+   },
+   "held_mean": 9.312499999999998,
+   "seen_mean": 0.017857142857142856,
+   "real_mean": -12.029375,
+   "real_std": 0.5602528028711682
+  }
+ ]
+}

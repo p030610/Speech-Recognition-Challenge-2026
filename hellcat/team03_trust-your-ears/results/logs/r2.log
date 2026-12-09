@@ -1,0 +1,286 @@
+[    0s] w_turbo_ft fold 0
+`torch_dtype` is deprecated! Use `dtype` instead!
+/workspace/hc/venv/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+[   41s]   epoch 1/8 loss 0.3876 (24s)
+[   65s]   epoch 2/8 loss 0.1974 (48s)
+[   89s]   epoch 3/8 loss 0.1496 (72s)
+[  113s]   epoch 4/8 loss 0.1263 (96s)
+[  137s]   epoch 5/8 loss 0.1119 (120s)
+[  161s]   epoch 6/8 loss 0.0987 (144s)
+[  185s]   epoch 7/8 loss 0.1034 (168s)
+[  209s]   epoch 8/8 loss 0.0874 (192s)
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[  223s]   w_turbo_ft fold 0 held-out CER so far: 3.194
+[  223s] w_turbo_ft fold 1
+[  250s]   epoch 1/8 loss 0.4241 (24s)
+[  274s]   epoch 2/8 loss 0.2186 (48s)
+[  298s]   epoch 3/8 loss 0.1578 (72s)
+[  322s]   epoch 4/8 loss 0.1332 (96s)
+[  346s]   epoch 5/8 loss 0.1247 (120s)
+[  370s]   epoch 6/8 loss 0.1021 (144s)
+[  394s]   epoch 7/8 loss 0.0974 (168s)
+[  418s]   epoch 8/8 loss 0.1060 (192s)
+[  432s]   w_turbo_ft fold 1 held-out CER so far: 2.458
+[  432s] w_turbo_ft fold 2
+[  459s]   epoch 1/8 loss 0.3991 (24s)
+[  483s]   epoch 2/8 loss 0.2098 (48s)
+[  507s]   epoch 3/8 loss 0.1608 (72s)
+[  531s]   epoch 4/8 loss 0.1238 (96s)
+[  555s]   epoch 5/8 loss 0.1114 (120s)
+[  579s]   epoch 6/8 loss 0.0995 (144s)
+[  603s]   epoch 7/8 loss 0.0850 (168s)
+[  627s]   epoch 8/8 loss 0.0874 (191s)
+[  641s]   w_turbo_ft fold 2 held-out CER so far: 2.592
+[  641s] w_turbo_ft fold 3
+[  668s]   epoch 1/8 loss 0.4432 (24s)
+[  693s]   epoch 2/8 loss 0.2040 (48s)
+[  717s]   epoch 3/8 loss 0.1640 (72s)
+[  741s]   epoch 4/8 loss 0.1307 (96s)
+[  765s]   epoch 5/8 loss 0.1072 (120s)
+[  788s]   epoch 6/8 loss 0.0986 (144s)
+[  812s]   epoch 7/8 loss 0.0979 (168s)
+[  836s]   epoch 8/8 loss 0.0899 (192s)
+[W1128 13:36:51.275918089 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 308281344 bytes (free: 307298304, total: 33668988928).
+[  850s]   w_turbo_ft fold 3 held-out CER so far: 2.407
+[  850s] w_turbo_ft fold 4
+[  877s]   epoch 1/8 loss 0.4083 (24s)
+[  900s]   epoch 2/8 loss 0.2211 (48s)
+[  924s]   epoch 3/8 loss 0.1722 (72s)
+[  948s]   epoch 4/8 loss 0.1401 (95s)
+[  972s]   epoch 5/8 loss 0.1212 (119s)
+[  996s]   epoch 6/8 loss 0.1115 (143s)
+[ 1020s]   epoch 7/8 loss 0.1070 (167s)
+[ 1044s]   epoch 8/8 loss 0.0940 (191s)
+[ 1058s]   w_turbo_ft fold 4 held-out CER so far: 2.291
+[ 1058s] w_turbo_ft full-train
+[ 1091s]   epoch 1/8 loss 0.3942 (30s)
+[ 1121s]   epoch 2/8 loss 0.2144 (60s)
+[ 1151s]   epoch 3/8 loss 0.1536 (89s)
+[ 1180s]   epoch 4/8 loss 0.1402 (119s)
+[ 1210s]   epoch 5/8 loss 0.1052 (149s)
+[ 1240s]   epoch 6/8 loss 0.1097 (178s)
+[ 1269s]   epoch 7/8 loss 0.0933 (208s)
+[ 1299s]   epoch 8/8 loss 0.0954 (238s)
+[ 1354s] === w_turbo_ft: train 2.291 | eval 2.649 ===
+[ 1354s] w_ft_b fold 0
+[W1128 13:45:33.454157432 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 123731968 bytes (free: 74514432, total: 33668988928).
+[W1128 13:45:33.454362521 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 123731968 bytes (free: 74514432, total: 33668988928).
+[ 1360s] openai/whisper-large-v3: out of memory at batch 8, retrying with 4
+[ 1415s]   epoch 1/8 loss 0.3153 (50s)
+[ 1464s]   epoch 2/8 loss 0.1529 (99s)
+[ 1513s]   epoch 3/8 loss 0.1034 (148s)
+[ 1562s]   epoch 4/8 loss 0.0862 (197s)
+[ 1611s]   epoch 5/8 loss 0.0638 (246s)
+[ 1661s]   epoch 6/8 loss 0.0647 (296s)
+[ 1710s]   epoch 7/8 loss 0.0656 (345s)
+[ 1759s]   epoch 8/8 loss 0.0528 (395s)
+[W1128 13:52:14.411861034 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 114360320, total: 33668988928).
+[ 1831s]   w_ft_b fold 0 held-out CER so far: 2.852
+[ 1831s] w_ft_b fold 1
+[ 1885s]   epoch 1/8 loss 0.3206 (49s)
+[ 1934s]   epoch 2/8 loss 0.1631 (98s)
+[ 1983s]   epoch 3/8 loss 0.0991 (147s)
+[ 2032s]   epoch 4/8 loss 0.0872 (197s)
+[ 2082s]   epoch 5/8 loss 0.0671 (247s)
+[ 2131s]   epoch 6/8 loss 0.0704 (296s)
+[ 2178s]   epoch 7/8 loss 0.0681 (343s)
+[ 2227s]   epoch 8/8 loss 0.0618 (391s)
+[W1128 14:00:02.854506799 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 36765696, total: 33668988928).
+[ 2297s]   w_ft_b fold 1 held-out CER so far: 2.296
+[ 2297s] w_ft_b fold 2
+[ 2351s]   epoch 1/8 loss 0.3030 (49s)
+[ 2400s]   epoch 2/8 loss 0.1526 (98s)
+[ 2449s]   epoch 3/8 loss 0.1032 (147s)
+[ 2498s]   epoch 4/8 loss 0.0786 (195s)
+[ 2546s]   epoch 5/8 loss 0.0849 (244s)
+[ 2596s]   epoch 6/8 loss 0.0690 (293s)
+[ 2645s]   epoch 7/8 loss 0.0577 (343s)
+[ 2694s]   epoch 8/8 loss 0.0610 (392s)
+[W1128 14:07:49.081111194 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 7405568, total: 33668988928).
+[ 2767s]   w_ft_b fold 2 held-out CER so far: 2.522
+[ 2767s] w_ft_b fold 3
+[ 2821s]   epoch 1/8 loss 0.3182 (50s)
+[ 2870s]   epoch 2/8 loss 0.1604 (99s)
+[ 2919s]   epoch 3/8 loss 0.1126 (148s)
+[ 2968s]   epoch 4/8 loss 0.0854 (197s)
+[ 3017s]   epoch 5/8 loss 0.0728 (246s)
+[ 3066s]   epoch 6/8 loss 0.0596 (294s)
+[ 3115s]   epoch 7/8 loss 0.0616 (343s)
+[ 3164s]   epoch 8/8 loss 0.0623 (392s)
+[W1128 14:15:39.937161374 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 76611584, total: 33668988928).
+[ 3230s]   w_ft_b fold 3 held-out CER so far: 2.372
+[ 3230s] w_ft_b fold 4
+[ 3284s]   epoch 1/8 loss 0.3199 (50s)
+[ 3333s]   epoch 2/8 loss 0.1537 (99s)
+[ 3382s]   epoch 3/8 loss 0.1148 (148s)
+[ 3431s]   epoch 4/8 loss 0.0797 (196s)
+[ 3480s]   epoch 5/8 loss 0.0740 (246s)
+[ 3530s]   epoch 6/8 loss 0.0677 (295s)
+[ 3579s]   epoch 7/8 loss 0.0608 (345s)
+[ 3628s]   epoch 8/8 loss 0.0622 (394s)
+[W1128 14:23:23.470313899 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 74514432, total: 33668988928).
+[ 3701s]   w_ft_b fold 4 held-out CER so far: 2.189
+[ 3701s] w_ft_b full-train
+[ 3767s]   epoch 1/8 loss 0.3164 (62s)
+[ 3828s]   epoch 2/8 loss 0.1492 (122s)
+[ 3889s]   epoch 3/8 loss 0.0969 (183s)
+[ 3949s]   epoch 4/8 loss 0.0871 (244s)
+[ 4010s]   epoch 5/8 loss 0.0698 (305s)
+[ 4071s]   epoch 6/8 loss 0.0710 (366s)
+[ 4133s]   epoch 7/8 loss 0.0670 (427s)
+[ 4194s]   epoch 8/8 loss 0.0600 (488s)
+[W1128 14:32:49.870406738 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 101777408, total: 33668988928).
+[ 4482s] === w_ft_b: train 2.189 | eval 2.511 ===
+[ 4482s] w_v2_ft fold 0
+[W1128 14:38:07.330987127 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 133234688, total: 33668988928).
+[W1128 14:38:07.405605598 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 9502720, total: 33668988928).
+[W1128 14:38:07.405749234 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 9502720, total: 33668988928).
+[ 4514s] openai/whisper-large-v2: out of memory at batch 8, retrying with 4
+[ 4566s]   epoch 1/6 loss 0.3984 (48s)
+[ 4614s]   epoch 2/6 loss 0.1901 (97s)
+[ 4663s]   epoch 3/6 loss 0.1262 (146s)
+[ 4711s]   epoch 4/6 loss 0.0986 (193s)
+[ 4759s]   epoch 5/6 loss 0.0744 (241s)
+[ 4809s]   epoch 6/6 loss 0.0769 (291s)
+[W1128 14:43:04.652183761 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 78708736, total: 33668988928).
+[ 4879s]   w_v2_ft fold 0 held-out CER so far: 3.240
+[ 4879s] w_v2_ft fold 1
+[ 4932s]   epoch 1/6 loss 0.4001 (49s)
+[ 4981s]   epoch 2/6 loss 0.2128 (99s)
+[ 5030s]   epoch 3/6 loss 0.1304 (148s)
+[ 5080s]   epoch 4/6 loss 0.0967 (197s)
+[ 5128s]   epoch 5/6 loss 0.0867 (245s)
+[ 5178s]   epoch 6/6 loss 0.0819 (295s)
+[W1128 14:49:13.732257508 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 19988480, total: 33668988928).
+[ 5247s]   w_v2_ft fold 1 held-out CER so far: 2.632
+[ 5247s] w_v2_ft fold 2
+[ 5300s]   epoch 1/6 loss 0.3901 (49s)
+[ 5350s]   epoch 2/6 loss 0.1858 (99s)
+[ 5399s]   epoch 3/6 loss 0.1146 (148s)
+[ 5448s]   epoch 4/6 loss 0.0908 (197s)
+[ 5497s]   epoch 5/6 loss 0.0809 (246s)
+[ 5545s]   epoch 6/6 loss 0.0808 (294s)
+[W1128 14:55:20.870871924 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 99680256, total: 33668988928).
+[ 5616s]   w_v2_ft fold 2 held-out CER so far: 2.972
+[ 5616s] w_v2_ft fold 3
+[ 5669s]   epoch 1/6 loss 0.3961 (49s)
+[ 5718s]   epoch 2/6 loss 0.1958 (98s)
+[ 5766s]   epoch 3/6 loss 0.1352 (146s)
+[ 5815s]   epoch 4/6 loss 0.0990 (195s)
+[ 5865s]   epoch 5/6 loss 0.0779 (244s)
+[ 5914s]   epoch 6/6 loss 0.0810 (294s)
+[W1128 15:01:29.925734008 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 131137536, total: 33668988928).
+[ 5979s]   w_v2_ft fold 3 held-out CER so far: 2.910
+[ 5979s] w_v2_ft fold 4
+[ 6032s]   epoch 1/6 loss 0.4080 (49s)
+[ 6081s]   epoch 2/6 loss 0.2071 (98s)
+[ 6130s]   epoch 3/6 loss 0.1232 (147s)
+[ 6177s]   epoch 4/6 loss 0.0904 (194s)
+[ 6226s]   epoch 5/6 loss 0.0862 (243s)
+[ 6275s]   epoch 6/6 loss 0.0828 (292s)
+[W1128 15:07:30.125443972 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 78708736, total: 33668988928).
+[ 6347s]   w_v2_ft fold 4 held-out CER so far: 2.795
+[ 6347s] w_v2_ft full-train
+[ 6412s]   epoch 1/6 loss 0.3784 (61s)
+[ 6472s]   epoch 2/6 loss 0.1971 (121s)
+[ 6533s]   epoch 3/6 loss 0.1266 (182s)
+[ 6594s]   epoch 4/6 loss 0.0948 (243s)
+[ 6655s]   epoch 5/6 loss 0.0836 (304s)
+[ 6717s]   epoch 6/6 loss 0.0802 (365s)
+[W1128 15:14:52.684456903 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 155189248 bytes (free: 141623296, total: 33668988928).
+[ 7004s] === w_v2_ft: train 2.795 | eval 3.298 ===
+[ 7004s] q_ft_lo fold 0
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 10205.12it/s]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 7158s]   q_ft_lo fold 0 held-out CER so far: 4.152
+[ 7158s] q_ft_lo fold 1
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 90687.65it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 7307s]   q_ft_lo fold 1 held-out CER so far: 3.501
+[ 7307s] q_ft_lo fold 2
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 42981.77it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 7456s]   q_ft_lo fold 2 held-out CER so far: 3.546
+[ 7456s] q_ft_lo fold 3
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 28728.11it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 7604s]   q_ft_lo fold 3 held-out CER so far: 3.330
+[ 7604s] q_ft_lo fold 4
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 23077.33it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 7749s]   q_ft_lo fold 4 held-out CER so far: 3.075
+[ 7749s] q_ft_lo full-train
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 47393.27it/s]
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[ 7976s] === q_ft_lo: train 3.075 | eval 3.719 ===
+[ 7976s] patch source: w_ft_b
+[ 7976s] === R2 single candidates (train | eval) ===
+[ 7976s] === w_nd: 2.590 | 4.024 ===
+[ 7976s] === q: 2.296 | 2.827 ===
+[ 7976s] === w_ft: 2.198 | 2.516 ===
+[ 7976s] === q_ft: 2.870 | 3.481 ===
+[ 7976s] === w_turbo_ft: 2.291 | 2.649 ===
+[ 7976s] === w_ft_b: 2.189 | 2.511 ===
+[ 7976s] === w_v2_ft: 2.795 | 3.298 ===
+[ 7976s] === q_ft_lo: 2.263 | 2.821 ===
+[ 7976s] === draft: 6.132 | 7.432 ===
+[ 7987s]   tune_cd rover start=1.0 -> 1.647 {'w_nd': 0.0, 'q': 1.0, 'w_ft': 1.0, 'q_ft': 1.0, 'w_turbo_ft': 1.0, 'w_ft_b': 1.0, 'w_v2_ft': 1.0, 'q_ft_lo': 1.0, 'draft': 1.0}
+[ 7999s]   tune_cd rover start=0.0 -> 1.680 {'w_nd': 0.5, 'q': 1.5, 'w_ft': 1.0, 'q_ft': 0.0, 'w_turbo_ft': 2.0, 'w_ft_b': 1.5, 'w_v2_ft': 1.0, 'q_ft_lo': 1.5, 'draft': 2.0}
+[ 8000s]   tune_cd mbr start=1.0 -> 1.675 {'w_nd': 0.0, 'q': 1.0, 'w_ft': 1.0, 'q_ft': 1.0, 'w_turbo_ft': 1.0, 'w_ft_b': 1.0, 'w_v2_ft': 1.0, 'q_ft_lo': 1.0, 'draft': 1.0}
+[ 8001s]   tune_cd mbr start=0.0 -> 1.708 {'w_nd': 0.5, 'q': 1.5, 'w_ft': 1.0, 'q_ft': 0.5, 'w_turbo_ft': 0.5, 'w_ft_b': 1.0, 'w_v2_ft': 1.0, 'q_ft_lo': 1.0, 'draft': 1.0}
+[ 8004s] === R2 tuned on train: 1.647 mode=rover weights={'w_nd': 0.0, 'q': 1.0, 'w_ft': 1.0, 'q_ft': 1.0, 'w_turbo_ft': 1.0, 'w_ft_b': 1.0, 'w_v2_ft': 1.0, 'q_ft_lo': 1.0, 'draft': 1.0} ===
+[ 8004s] === R2 FINAL eval micro CER: 1.9509 ===
+[ 8004s] === ALL DONE ===
+EXIT 0

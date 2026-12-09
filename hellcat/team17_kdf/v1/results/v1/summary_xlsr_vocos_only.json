@@ -1,0 +1,86 @@
+{
+ "args": {
+  "tag": "xlsr_vocos_only",
+  "model": "facebook/wav2vec2-xls-r-300m",
+  "holdout": [],
+  "only": [
+   "vocos"
+  ],
+  "steps": 1500,
+  "bs": 16,
+  "lr": 2e-05,
+  "eval_every": 500,
+  "seed": 0
+ },
+ "train_gens": [
+  "vocos"
+ ],
+ "hist": [
+  {
+   "step": 500,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 58.74999999999999,
+    "dac_24": 51.37500000000001,
+    "dac_44": 56.00000000000001,
+    "encodec_24": 38.375,
+    "encodec_6": 21.25,
+    "griffinlim": 0.8750000000000001,
+    "hifigan_t5": 49.74999999999999,
+    "mimi": 63.625,
+    "sb_hifigan_16": 48.0,
+    "sb_hifigan_22": 63.375,
+    "sb_hifigan_lj": 60.875,
+    "vocos_enc": 39.37500000000001
+   },
+   "held_mean": 45.96875,
+   "seen_mean": 0.0,
+   "real_mean": -26.0678125,
+   "real_std": 0.951915780068673
+  },
+  {
+   "step": 1000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 60.87499999999999,
+    "dac_24": 50.625,
+    "dac_44": 58.62499999999999,
+    "encodec_24": 38.0,
+    "encodec_6": 22.749999999999996,
+    "griffinlim": 1.25,
+    "hifigan_t5": 49.625,
+    "mimi": 67.25,
+    "sb_hifigan_16": 46.75,
+    "sb_hifigan_22": 67.0,
+    "sb_hifigan_lj": 64.875,
+    "vocos_enc": 41.375
+   },
+   "held_mean": 47.416666666666664,
+   "seen_mean": 0.0,
+   "real_mean": -28.7990625,
+   "real_std": 0.9239727721062727
+  },
+  {
+   "step": 1500,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 60.74999999999999,
+    "dac_24": 50.5,
+    "dac_44": 58.5,
+    "encodec_24": 37.375,
+    "encodec_6": 22.125,
+    "griffinlim": 1.0,
+    "hifigan_t5": 49.375,
+    "mimi": 67.75,
+    "sb_hifigan_16": 46.375,
+    "sb_hifigan_22": 66.375,
+    "sb_hifigan_lj": 64.75,
+    "vocos_enc": 40.625
+   },
+   "held_mean": 47.125,
+   "seen_mean": 0.0,
+   "real_mean": -29.6784375,
+   "real_std": 0.9339912987248596
+  }
+ ]
+}

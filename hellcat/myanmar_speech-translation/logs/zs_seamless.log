@@ -1,0 +1,11 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Fetching 2 files:  50%|█████     | 1/2 [04:09<04:09, 249.92s/it]Fetching 2 files: 100%|██████████| 2/2 [04:12<00:00, 126.42s/it]Fetching 2 files: 100%|██████████| 2/2 [04:12<00:00, 126.42s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [01:34<01:34, 94.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [03:06<00:00, 93.33s/it]Loading checkpoint shards: 100%|██████████| 2/2 [03:06<00:00, 93.48s/it]
+  seamless mya done (1098 s)
+  seamless eng done (1411 s)
+  seamless kor done (1864 s)
+seamless: 1864 s
+seamless                     en | CER 0.0780 | BLEU 15.02 | chrF++ 40.43 | n 299/300
+seamless                     ko | CER 0.0787 | BLEU 1.16 | chrF++ 13.59 | n 300/300

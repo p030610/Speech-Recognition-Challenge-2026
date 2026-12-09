@@ -1,0 +1,33 @@
+### STAGE spectral branch: fit on all generators, score dev and eval
+=== spectral branch (gb, all3) fitted on all generators; dev EER%: vocos 0.50  dac_16 0.75  dac_24 0.50  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 24.50  hifigan_t5 0.25  mimi 0.00  sb_hifigan_16 0.75  sb_hifigan_22 0.00  sb_hifigan_lj 0.25  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+### STAGE SSL ensemble: dev scores
+scored with xlsr_all2
+scored with wavlm_all2
+=== dev EER% xlsr_all2              vocos 0.00  dac_16 0.88  dac_24 4.00  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.12  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+=== dev EER% wavlm_all2             vocos 0.25  dac_16 1.00  dac_24 3.75  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.88  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+=== dev EER% ENSEMBLE               vocos 0.00  dac_16 0.50  dac_24 2.75  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+### STAGE SSL ensemble: eval scores
+scored with xlsr_all2
+scored with wavlm_all2
+=== wrote 1371 eval scores -> /workspace/kdf/scores_hellcat_v2_ssl_only.csv ===
+### STAGE fusion
+=== dev EER% of the fused score (all generators seen): vocos 0.00  dac_16 0.00  dac_24 0.00  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00 ===
+=== wrote 1371 fused eval scores -> /workspace/kdf/scores_hellcat_v2.csv ===
+### STAGE organizers' evaluate.py (fused system)
+{
+ "n_eval": 1371,
+ "missing": 0,
+ "EER": 0.15043763676148797,
+ "EER_by_generator": {
+  "bigvgan": 0.19693654266958424,
+  "vocos": 0.0
+ },
+ "EER_seen": 0.0,
+ "EER_unseen": 0.19693654266958424,
+ "system": "Hellcat v2"
+}
+
+| System | EER (all) | EER seen | EER unseen | bigvgan | vocos |
+| Hellcat v2 | 15.04 | 0.00 | 19.69 | 19.69 | 0.00 |
+### ALL DONE
+EXIT 0

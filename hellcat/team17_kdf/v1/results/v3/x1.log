@@ -1,0 +1,249 @@
+### STAGE prep extra real speech (zx, libri)
+zeroth train: 17984 utterances of 83 KDF-train speakers
+=== zx: 1500 files, 83 speakers ===
+=== libri: 3000 files, 106 speakers ===
+### STAGE copies of the check set (all generators)
+=== hifigan_t5: 600 new files, median lag -7.5, 22s ===
+=== sb_hifigan_16: 600 new files, median lag 688.0, 17s ===
+=== sb_hifigan_22: 600 new files, median lag 719.0, 22s ===
+=== sb_hifigan_lj: 600 new files, median lag 708.0, 21s ===
+=== encodec_6: 600 new files, median lag 0.0, 35s ===
+=== encodec_24: 600 new files, median lag 0.0, 38s ===
+=== dac_16: 600 new files, median lag -8.0, 23s ===
+=== dac_24: 600 new files, median lag -5.0, 37s ===
+=== dac_44: 600 new files, median lag 0.0, 47s ===
+=== mimi: 600 new files, median lag 0.0, 37s ===
+=== vocos_enc: 600 new files, median lag 0.0, 24s ===
+=== griffinlim: 600 new files, median lag -7.5, 16s ===
+=== univnet: 600 new files, median lag -12.5, 23s ===
+=== snac: 600 new files, median lag 1.0, 18s ===
+=== encodec_3: 600 new files, median lag 0.0, 34s ===
+=== encodec_12: 600 new files, median lag 0.0, 35s ===
+=== vocos_enc12: 600 new files, median lag 0.0, 25s ===
+=== pwg_lj_pwg: 600 new files, median lag -5.0, 41s ===
+=== pwg_lj_mbmelgan: 600 new files, median lag -5.0, 23s ===
+=== pwg_lj_stylemelgan: 600 new files, median lag 0.0, 26s ===
+Traceback (most recent call last):
+    raise FileURLRetrievalError(error)
+gdown.exceptions.FileURLRetrievalError: Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+Traceback (most recent call last):
+    raise FileURLRetrievalError(message)
+gdown.exceptions.FileURLRetrievalError: Failed to retrieve file url:
+=== pwg_lj_hifigan FAILED ===
+=== pwg_libri_pwg: 600 new files, median lag -4.5, 46s ===
+Traceback (most recent call last):
+    raise FileURLRetrievalError(error)
+gdown.exceptions.FileURLRetrievalError: Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+Traceback (most recent call last):
+    raise FileURLRetrievalError(message)
+gdown.exceptions.FileURLRetrievalError: Failed to retrieve file url:
+=== pwg_libri_hifigan FAILED ===
+=== pwg_vctk_pwg: 600 new files, median lag -1.0, 45s ===
+=== pwg_vctk_mbmelgan: 600 new files, median lag -15.5, 24s ===
+Traceback (most recent call last):
+    raise FileURLRetrievalError(error)
+gdown.exceptions.FileURLRetrievalError: Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+Traceback (most recent call last):
+    raise FileURLRetrievalError(message)
+gdown.exceptions.FileURLRetrievalError: Failed to retrieve file url:
+=== pwg_vctk_hifigan FAILED ===
+### STAGE copies of the extra training speech (6 generators per file)
+=== hifigan_t5: 998 new files, median lag 1.0, 32s ===
+=== sb_hifigan_16: 1030 new files, median lag 693.0, 29s ===
+=== sb_hifigan_22: 999 new files, median lag 728.0, 33s ===
+=== sb_hifigan_lj: 1057 new files, median lag 721.0, 34s ===
+=== encodec_6: 1020 new files, median lag 0.0, 54s ===
+=== encodec_24: 1069 new files, median lag 0.0, 59s ===
+=== dac_16: 1019 new files, median lag -8.0, 39s ===
+=== dac_24: 1022 new files, median lag -5.0, 58s ===
+=== dac_44: 1036 new files, median lag 0.0, 63s ===
+=== mimi: 1002 new files, median lag 0.0, 61s ===
+=== vocos_enc: 1081 new files, median lag 0.0, 40s ===
+=== griffinlim: 1047 new files, median lag 1.0, 28s ===
+=== univnet: 1037 new files, median lag -2.0, 36s ===
+=== snac: 1020 new files, median lag 0.0, 28s ===
+=== encodec_3: 1081 new files, median lag 0.0, 56s ===
+=== encodec_12: 1047 new files, median lag 0.0, 53s ===
+=== vocos_enc12: 1076 new files, median lag 0.0, 39s ===
+=== pwg_lj_pwg: 1026 new files, median lag 5.0, 51s ===
+=== pwg_lj_mbmelgan: 1041 new files, median lag 2.0, 29s ===
+=== pwg_lj_stylemelgan: 1067 new files, median lag 6.0, 34s ===
+Traceback (most recent call last):
+    raise FileURLRetrievalError(error)
+gdown.exceptions.FileURLRetrievalError: Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+Traceback (most recent call last):
+    raise FileURLRetrievalError(message)
+gdown.exceptions.FileURLRetrievalError: Failed to retrieve file url:
+=== pwg_lj_hifigan FAILED ===
+=== pwg_libri_pwg: 1040 new files, median lag -2.0, 58s ===
+Traceback (most recent call last):
+    raise FileURLRetrievalError(error)
+gdown.exceptions.FileURLRetrievalError: Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+Traceback (most recent call last):
+    raise FileURLRetrievalError(message)
+gdown.exceptions.FileURLRetrievalError: Failed to retrieve file url:
+=== pwg_libri_hifigan FAILED ===
+=== pwg_vctk_pwg: 1044 new files, median lag 4.0, 56s ===
+=== pwg_vctk_mbmelgan: 1064 new files, median lag -2.0, 32s ===
+Traceback (most recent call last):
+    raise FileURLRetrievalError(error)
+gdown.exceptions.FileURLRetrievalError: Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+Traceback (most recent call last):
+    raise FileURLRetrievalError(message)
+gdown.exceptions.FileURLRetrievalError: Failed to retrieve file url:
+=== pwg_vctk_hifigan FAILED ===
+### STAGE W0 wavlm_ref  (KDF train only, paired+mix, 4000 steps) - reference for the check set
+[    1s] args {"tag": "wavlm_ref", "model": "microsoft/wavlm-large", "holdout": [], "only": [], "xsets": [], "ood": ["ood_ko"], "steps": 4000, "bs": 16, "lr": 2e-05, "eval_every": 2000, "seed": 0, "paired": true, "mix": true, "aug": false}
+[    1s] train real files: 1500 | fake pairs per generator: {'vocos': 1500, 'dac_16': 1500, 'dac_24': 1500, 'dac_44': 1500, 'encodec_12': 1500, 'encodec_24': 1500, 'encodec_3': 1500, 'encodec_6': 1500, 'griffinlim': 1500, 'hifigan_t5': 1500, 'mimi': 1500, 'sb_hifigan_16': 1500, 'sb_hifigan_22': 1500, 'sb_hifigan_lj': 1500, 'snac': 1500, 'univnet': 1500, 'vocos_enc': 1500, 'vocos_enc12': 1500}
+[    1s] held-out (dev only): []
+[   22s] step 100/4000 loss 0.6689
+[   37s] step 200/4000 loss 0.6109
+[   53s] step 300/4000 loss 0.4780
+[   68s] step 400/4000 loss 0.4022
+[   84s] step 500/4000 loss 0.3551
+[   99s] step 600/4000 loss 0.2876
+[  114s] step 700/4000 loss 0.2782
+[  129s] step 800/4000 loss 0.2951
+[  145s] step 900/4000 loss 0.2180
+[  160s] step 1000/4000 loss 0.2607
+[  175s] step 1100/4000 loss 0.2084
+[  191s] step 1200/4000 loss 0.2347
+[  206s] step 1300/4000 loss 0.2020
+[  221s] step 1400/4000 loss 0.2016
+[  236s] step 1500/4000 loss 0.1866
+[  251s] step 1600/4000 loss 0.1795
+[  266s] step 1700/4000 loss 0.1686
+[  281s] step 1800/4000 loss 0.1621
+[  296s] step 1900/4000 loss 0.1594
+[  312s] step 2000/4000 loss 0.1813
+[  544s]   dev EER%  vocos 0.00  dac_16 1.25  dac_24 8.62  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.75  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  668s]   OOD ood_ko real: z median 1.70  p90 2.91  z>2 36.5%  z>3 8.7% | EER% vs own fakes: mean 3.90  dac_16 13.50  dac_24 33.25  dac_44 2.50  encodec_12 0.50  encodec_24 0.50  encodec_3 0.00  encodec_6 0.00  griffinlim 1.75  hifigan_t5 2.75  mimi 0.00  sb_hifigan_16 6.50  sb_hifigan_22 0.50  sb_hifigan_lj 0.50  snac 0.00  univnet 2.00  vocos_enc 0.50  vocos_enc12 1.50
+[  668s]   step 2000: held-out mean - | seen mean 0.59
+[  683s] step 2100/4000 loss 0.1679
+[  698s] step 2200/4000 loss 0.1849
+[  713s] step 2300/4000 loss 0.1275
+[  728s] step 2400/4000 loss 0.1532
+[  743s] step 2500/4000 loss 0.1188
+[  758s] step 2600/4000 loss 0.0969
+[  773s] step 2700/4000 loss 0.1690
+[  788s] step 2800/4000 loss 0.1141
+[  803s] step 2900/4000 loss 0.0973
+[  818s] step 3000/4000 loss 0.1006
+[  833s] step 3100/4000 loss 0.1022
+[  848s] step 3200/4000 loss 0.1342
+[  863s] step 3300/4000 loss 0.1184
+[  878s] step 3400/4000 loss 0.0974
+[  893s] step 3500/4000 loss 0.1361
+[  908s] step 3600/4000 loss 0.1046
+[  923s] step 3700/4000 loss 0.1252
+[  938s] step 3800/4000 loss 0.1084
+[  953s] step 3900/4000 loss 0.1254
+[  968s] step 4000/4000 loss 0.1302
+[ 1201s]   dev EER%  vocos 0.00  dac_16 1.00  dac_24 7.00  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 1.12  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1325s]   OOD ood_ko real: z median 2.10  p90 3.48  z>2 55.2%  z>3 19.0% | EER% vs own fakes: mean 3.63  dac_16 11.00  dac_24 31.25  dac_44 1.25  encodec_12 0.50  encodec_24 0.50  encodec_3 0.00  encodec_6 0.00  griffinlim 1.50  hifigan_t5 3.75  mimi 0.00  sb_hifigan_16 7.00  sb_hifigan_22 0.50  sb_hifigan_lj 0.50  snac 0.00  univnet 2.00  vocos_enc 0.50  vocos_enc12 1.50
+[ 1325s]   step 4000: held-out mean - | seen mean 0.51
+[ 1326s] === DONE wavlm_ref ===
+### STAGE W1 wavlm_x1  (+ zx + libri)
+[    1s] args {"tag": "wavlm_x1", "model": "microsoft/wavlm-large", "holdout": [], "only": [], "xsets": ["zx", "libri"], "ood": ["ood_ko"], "steps": 4000, "bs": 16, "lr": 2e-05, "eval_every": 2000, "seed": 0, "paired": true, "mix": true, "aug": false}
+[    1s] train real files: 6000 | fake pairs per generator: {'vocos': 1500, 'dac_16': 2519, 'dac_24': 2522, 'dac_44': 2536, 'encodec_12': 2547, 'encodec_24': 2569, 'encodec_3': 2581, 'encodec_6': 2520, 'griffinlim': 2547, 'hifigan_t5': 2498, 'mimi': 2502, 'sb_hifigan_16': 2530, 'sb_hifigan_22': 2499, 'sb_hifigan_lj': 2557, 'snac': 2520, 'univnet': 2537, 'vocos_enc': 2581, 'vocos_enc12': 2576}
+[    1s] held-out (dev only): []
+[   23s] step 100/4000 loss 0.6506
+[   38s] step 200/4000 loss 0.6465
+[   54s] step 300/4000 loss 0.6208
+[   70s] step 400/4000 loss 0.4074
+[   85s] step 500/4000 loss 0.3721
+[  101s] step 600/4000 loss 0.3411
+[  116s] step 700/4000 loss 0.2938
+[  132s] step 800/4000 loss 0.2817
+[  147s] step 900/4000 loss 0.3213
+[  163s] step 1000/4000 loss 0.2960
+[  178s] step 1100/4000 loss 0.2315
+[  194s] step 1200/4000 loss 0.2556
+[  209s] step 1300/4000 loss 0.2538
+[  224s] step 1400/4000 loss 0.2279
+[  240s] step 1500/4000 loss 0.2336
+[  255s] step 1600/4000 loss 0.1977
+[  270s] step 1700/4000 loss 0.2033
+[  285s] step 1800/4000 loss 0.2626
+[  301s] step 1900/4000 loss 0.2130
+[  316s] step 2000/4000 loss 0.2175
+[  549s]   dev EER%  vocos 0.25  dac_16 2.25  dac_24 9.12  dac_44 0.50  encodec_12 0.00  encodec_24 0.25  encodec_3 0.00  encodec_6 0.00  griffinlim 1.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  673s]   OOD ood_ko real: z median 1.46  p90 3.20  z>2 37.5%  z>3 12.5% | EER% vs own fakes: mean 3.21  dac_16 15.75  dac_24 25.50  dac_44 2.25  encodec_12 0.50  encodec_24 0.50  encodec_3 0.00  encodec_6 0.00  griffinlim 0.50  hifigan_t5 1.00  mimi 0.50  sb_hifigan_16 4.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.50  vocos_enc 1.00  vocos_enc12 2.50
+[  673s]   step 2000: held-out mean - | seen mean 0.74
+[  688s] step 2100/4000 loss 0.1967
+[  703s] step 2200/4000 loss 0.2174
+[  718s] step 2300/4000 loss 0.2064
+[  734s] step 2400/4000 loss 0.1780
+[  749s] step 2500/4000 loss 0.1828
+[  764s] step 2600/4000 loss 0.1767
+[  780s] step 2700/4000 loss 0.1880
+[  795s] step 2800/4000 loss 0.1764
+[  810s] step 2900/4000 loss 0.1621
+[  825s] step 3000/4000 loss 0.1759
+[  840s] step 3100/4000 loss 0.1540
+[  856s] step 3200/4000 loss 0.1573
+[  871s] step 3300/4000 loss 0.1476
+[  886s] step 3400/4000 loss 0.1745
+[  901s] step 3500/4000 loss 0.1578
+[  916s] step 3600/4000 loss 0.1700
+[  931s] step 3700/4000 loss 0.1499
+[  947s] step 3800/4000 loss 0.1558
+[  962s] step 3900/4000 loss 0.1500
+[  977s] step 4000/4000 loss 0.1516
+[ 1215s]   dev EER%  vocos 0.25  dac_16 1.12  dac_24 4.75  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.25  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1342s]   OOD ood_ko real: z median 2.35  p90 4.61  z>2 58.5%  z>3 38.3% | EER% vs own fakes: mean 2.40  dac_16 11.00  dac_24 20.75  dac_44 1.50  encodec_12 0.00  encodec_24 0.50  encodec_3 0.00  encodec_6 0.00  griffinlim 0.50  hifigan_t5 1.50  mimi 0.50  sb_hifigan_16 2.50  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.50  vocos_enc 0.50  vocos_enc12 1.00
+[ 1342s]   step 4000: held-out mean - | seen mean 0.35
+[ 1343s] === DONE wavlm_x1 ===
+### STAGE W2 wavlm_x1_aug  (+ zx + libri + channel augmentation)
+[    1s] args {"tag": "wavlm_x1_aug", "model": "microsoft/wavlm-large", "holdout": [], "only": [], "xsets": ["zx", "libri"], "ood": ["ood_ko"], "steps": 4000, "bs": 16, "lr": 2e-05, "eval_every": 2000, "seed": 0, "paired": true, "mix": true, "aug": true}
+[    1s] train real files: 6000 | fake pairs per generator: {'vocos': 1500, 'dac_16': 2519, 'dac_24': 2522, 'dac_44': 2536, 'encodec_12': 2547, 'encodec_24': 2569, 'encodec_3': 2581, 'encodec_6': 2520, 'griffinlim': 2547, 'hifigan_t5': 2498, 'mimi': 2502, 'sb_hifigan_16': 2530, 'sb_hifigan_22': 2499, 'sb_hifigan_lj': 2557, 'snac': 2520, 'univnet': 2537, 'vocos_enc': 2581, 'vocos_enc12': 2576}
+[    1s] held-out (dev only): []
+[   25s] step 100/4000 loss 0.6514
+[   44s] step 200/4000 loss 0.7288
+[   63s] step 300/4000 loss 0.6018
+[   82s] step 400/4000 loss 0.4475
+[  100s] step 500/4000 loss 0.4054
+[  119s] step 600/4000 loss 0.4330
+[  138s] step 700/4000 loss 0.3209
+[  156s] step 800/4000 loss 0.2888
+[  175s] step 900/4000 loss 0.2671
+[  193s] step 1000/4000 loss 0.3149
+[  212s] step 1100/4000 loss 0.2871
+[  231s] step 1200/4000 loss 0.2460
+[  250s] step 1300/4000 loss 0.2771
+[  268s] step 1400/4000 loss 0.2716
+[  287s] step 1500/4000 loss 0.3046
+[  305s] step 1600/4000 loss 0.2730
+[  324s] step 1700/4000 loss 0.2626
+[  342s] step 1800/4000 loss 0.3189
+[  361s] step 1900/4000 loss 0.2433
+[  379s] step 2000/4000 loss 0.2329
+[  612s]   dev EER%  vocos 0.00  dac_16 0.25  dac_24 15.75  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[  736s]   OOD ood_ko real: z median 1.87  p90 3.32  z>2 46.2%  z>3 16.2% | EER% vs own fakes: mean 2.35  dac_16 8.50  dac_24 28.00  dac_44 0.50  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 1.00  mimi 0.00  sb_hifigan_16 1.50  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.50
+[  736s]   step 2000: held-out mean - | seen mean 0.89
+[  754s] step 2100/4000 loss 0.2455
+[  772s] step 2200/4000 loss 0.2393
+[  791s] step 2300/4000 loss 0.2116
+[  809s] step 2400/4000 loss 0.2157
+[  827s] step 2500/4000 loss 0.2254
+[  846s] step 2600/4000 loss 0.1970
+[  865s] step 2700/4000 loss 0.2121
+[  883s] step 2800/4000 loss 0.1959
+[  901s] step 2900/4000 loss 0.2239
+[  920s] step 3000/4000 loss 0.2101
+[  938s] step 3100/4000 loss 0.1912
+[  957s] step 3200/4000 loss 0.1904
+[  975s] step 3300/4000 loss 0.1679
+[  993s] step 3400/4000 loss 0.2333
+[ 1011s] step 3500/4000 loss 0.1697
+[ 1030s] step 3600/4000 loss 0.1852
+[ 1048s] step 3700/4000 loss 0.1796
+[ 1067s] step 3800/4000 loss 0.1947
+[ 1085s] step 3900/4000 loss 0.2107
+[ 1104s] step 4000/4000 loss 0.2023
+[ 1340s]   dev EER%  vocos 0.00  dac_16 0.00  dac_24 10.25  dac_44 0.00  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 0.00  mimi 0.00  sb_hifigan_16 0.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.00  vocos_enc12 0.00
+[ 1467s]   OOD ood_ko real: z median 2.15  p90 3.71  z>2 53.7%  z>3 27.8% | EER% vs own fakes: mean 2.21  dac_16 7.00  dac_24 26.75  dac_44 0.50  encodec_12 0.00  encodec_24 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 0.00  hifigan_t5 1.00  mimi 0.00  sb_hifigan_16 1.00  sb_hifigan_22 0.00  sb_hifigan_lj 0.00  snac 0.00  univnet 0.00  vocos_enc 0.25  vocos_enc12 1.00
+[ 1467s]   step 4000: held-out mean - | seen mean 0.57
+[ 1468s] === DONE wavlm_x1_aug ===
+### ALL DONE
+EXIT 0

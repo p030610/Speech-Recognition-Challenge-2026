@@ -1,0 +1,77 @@
+features train/real (400, 54)
+features dev/real (200, 54)
+features ood/real (200, 54)
+features train/vocos (100, 54)
+features dev/vocos (100, 54)
+features train/dac_16 (100, 54)
+features dev/dac_16 (100, 54)
+features ood/dac_16 (60, 54)
+features train/dac_24 (100, 54)
+features dev/dac_24 (100, 54)
+features ood/dac_24 (60, 54)
+features train/dac_44 (100, 54)
+features dev/dac_44 (100, 54)
+features ood/dac_44 (60, 54)
+features train/encodec_12 (100, 54)
+features dev/encodec_12 (100, 54)
+features ood/encodec_12 (60, 54)
+features train/encodec_24 (100, 54)
+features dev/encodec_24 (100, 54)
+features ood/encodec_24 (60, 54)
+features train/encodec_3 (100, 54)
+features dev/encodec_3 (100, 54)
+features ood/encodec_3 (60, 54)
+features train/encodec_6 (100, 54)
+features dev/encodec_6 (100, 54)
+features ood/encodec_6 (60, 54)
+features train/griffinlim (100, 54)
+features dev/griffinlim (100, 54)
+features ood/griffinlim (60, 54)
+features train/hifigan_t5 (100, 54)
+features dev/hifigan_t5 (100, 54)
+features ood/hifigan_t5 (60, 54)
+features train/mimi (100, 54)
+features dev/mimi (100, 54)
+features ood/mimi (60, 54)
+features train/sb_hifigan_16 (100, 54)
+features dev/sb_hifigan_16 (100, 54)
+features ood/sb_hifigan_16 (60, 54)
+features train/sb_hifigan_22 (100, 54)
+features dev/sb_hifigan_22 (100, 54)
+features ood/sb_hifigan_22 (60, 54)
+features train/sb_hifigan_lj (100, 54)
+features dev/sb_hifigan_lj (100, 54)
+features ood/sb_hifigan_lj (60, 54)
+features train/snac (100, 54)
+features dev/snac (100, 54)
+features ood/snac (60, 54)
+features train/univnet (100, 54)
+features dev/univnet (100, 54)
+features ood/univnet (60, 54)
+features train/vocos_enc (100, 54)
+features dev/vocos_enc (100, 54)
+features ood/vocos_enc (60, 54)
+features train/vocos_enc12 (100, 54)
+features dev/vocos_enc12 (100, 54)
+features ood/vocos_enc12 (60, 54)
+=== hold out codecs DAC/Mimi/SNAC                         dev | held-out mean  13.85 | trained-on mean  7.62 | held-out: dac_16 41.00  dac_24 5.00  dac_44 7.25  mimi 9.00  snac 7.00 ===
+=== hold out codecs DAC/Mimi/SNAC                         ood | held-out mean  26.78 | trained-on mean 19.98 | held-out: dac_16 53.67  dac_24 21.83  dac_44 18.42  mimi 15.00  snac 25.00 ===
+=== hold out mel vocoders HiFi-GAN(sb)/UnivNet            dev | held-out mean  15.19 | trained-on mean  8.59 | held-out: sb_hifigan_16 40.00  sb_hifigan_22 7.00  sb_hifigan_lj 10.00  univnet 3.75 ===
+=== hold out mel vocoders HiFi-GAN(sb)/UnivNet            ood | held-out mean  35.73 | trained-on mean 24.96 | held-out: sb_hifigan_16 56.58  sb_hifigan_22 33.17  sb_hifigan_lj 31.58  univnet 21.58 ===
+=== hold out everything except the three resynthesisers   dev | held-out mean  23.00 | trained-on mean  0.75 | held-out: dac_16 35.25  dac_24 30.25  dac_44 33.25  encodec_12 0.00  encodec_3 0.00  encodec_6 0.00  griffinlim 49.00  mimi 33.00  sb_hifigan_16 18.00  sb_hifigan_22 24.00  sb_hifigan_lj 28.00  snac 27.25  univnet 20.00  vocos_enc 26.00  vocos_enc12 21.00 ===
+=== hold out everything except the three resynthesisers   ood | held-out mean  34.89 | trained-on mean  7.50 | held-out: dac_16 36.83  dac_24 43.67  dac_44 45.00  encodec_12 8.42  encodec_3 10.00  encodec_6 8.42  griffinlim 45.25  mimi 45.00  sb_hifigan_16 31.58  sb_hifigan_22 47.08  sb_hifigan_lj 42.08  snac 40.00  univnet 41.58  vocos_enc 40.00  vocos_enc12 38.42 ===
+
+single-feature dev EER%, mean over all generators (lower = more useful on its own), best 12:
+   encodec.d1.6-8k            19.36
+   vocos.d1.6-8k              19.76
+   encodec.logratio.6-8k      20.54
+   hifigan.d1.6-8k            24.46
+   hifigan.logratio.6-8k      24.76
+   encodec.d1.all             25.40
+   encodec.logratio.0-2k      27.03
+   vocos.logratio.6-8k        27.21
+   encodec.logratio.all       27.22
+   encodec.d1.0-2k            29.83
+   encodec.d1.4-6k            31.29
+   vocos.d2.6-8k              31.64
+EXIT 0

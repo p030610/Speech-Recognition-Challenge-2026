@@ -1,0 +1,119 @@
+{
+ "args": {
+  "tag": "xlsr_logo_hifigan",
+  "model": "facebook/wav2vec2-xls-r-300m",
+  "holdout": [
+   "hifigan_t5",
+   "sb_hifigan_16",
+   "sb_hifigan_22",
+   "sb_hifigan_lj"
+  ],
+  "only": [],
+  "steps": 2000,
+  "bs": 16,
+  "lr": 2e-05,
+  "eval_every": 500,
+  "seed": 0
+ },
+ "train_gens": [
+  "vocos",
+  "dac_16",
+  "dac_24",
+  "dac_44",
+  "encodec_24",
+  "encodec_6",
+  "griffinlim",
+  "mimi",
+  "vocos_enc"
+ ],
+ "hist": [
+  {
+   "step": 500,
+   "dev": {
+    "vocos": 0.25,
+    "dac_16": 7.999999999999999,
+    "dac_24": 15.125,
+    "dac_44": 2.625,
+    "encodec_24": 0.5,
+    "encodec_6": 0.0,
+    "griffinlim": 1.125,
+    "hifigan_t5": 0.5,
+    "mimi": 0.0,
+    "sb_hifigan_16": 0.8750000000000001,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 0.34375,
+   "seen_mean": 3.0694444444444446,
+   "real_mean": -9.19078125,
+   "real_std": 0.428847445877829
+  },
+  {
+   "step": 1000,
+   "dev": {
+    "vocos": 0.5,
+    "dac_16": 5.5,
+    "dac_24": 9.75,
+    "dac_44": 1.5,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 1.125,
+    "hifigan_t5": 3.6250000000000004,
+    "mimi": 0.0,
+    "sb_hifigan_16": 3.5000000000000004,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 1.7812500000000002,
+   "seen_mean": 2.0416666666666665,
+   "real_mean": -11.42328125,
+   "real_std": 0.4941681131188429
+  },
+  {
+   "step": 1500,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 2.75,
+    "dac_24": 5.375000000000001,
+    "dac_44": 0.25,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.25,
+    "hifigan_t5": 2.875,
+    "mimi": 0.0,
+    "sb_hifigan_16": 2.0,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 1.21875,
+   "seen_mean": 0.9583333333333334,
+   "real_mean": -14.1190625,
+   "real_std": 0.577020820546148
+  },
+  {
+   "step": 2000,
+   "dev": {
+    "vocos": 0.0,
+    "dac_16": 2.6250000000000004,
+    "dac_24": 4.625,
+    "dac_44": 0.0,
+    "encodec_24": 0.0,
+    "encodec_6": 0.0,
+    "griffinlim": 0.25,
+    "hifigan_t5": 2.75,
+    "mimi": 0.0,
+    "sb_hifigan_16": 1.5,
+    "sb_hifigan_22": 0.0,
+    "sb_hifigan_lj": 0.0,
+    "vocos_enc": 0.0
+   },
+   "held_mean": 1.0625,
+   "seen_mean": 0.8333333333333334,
+   "real_mean": -13.69875,
+   "real_std": 0.5834554931612179
+  }
+ ]
+}

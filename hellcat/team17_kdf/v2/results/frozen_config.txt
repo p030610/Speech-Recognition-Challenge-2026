@@ -1,0 +1,17 @@
+Hellcat / KDF v2 Track 1 - configuration frozen before any eval score was computed.
+written: 2026-12-02 05:33
+backbone: facebook/wav2vec2-xls-r-300m, frozen; layers 1-8, time mean + time std per layer (edges 0.1 s trimmed)
+classifier: standardise + L2 logistic regression (C=1), human = challenge TRAIN human/c0, generated = TRAIN c0 of the fold's seen generators
+training speakers: 80 % draw per seed (2026, 2027, 2028), same draw as the organizers' scripts
+score: capped at the 0.98 quantile of the DEV human/c0 scores of the same model
+external data: none. FLEURS: not used for anything except being scored (required by the scoring script)
+dev check (their R1 rule on dev halves): worst held-out miss 1.5 %, mean 0.3 %, human FA 1.9-2.7 %
+eval: one run of v2/scripts/run_logo.py --split eval --scores_dir results/hellcat
+
+---- second configuration, frozen before its eval scoring (eval was scored once before, with the first configuration) ----
+written: 2026-12-02 16:54
+views: XLS-R 300M layers 1-8, XLS-R 300M layers 5-8, WavLM-large layers 2-5 (time mean + std), one L2 logistic regression (C=1) per view
+score: mean of the view scores standardised on the calibration pool, capped at its 0.995 quantile
+calibration pool: human/c0 of dev + human/c0 of the train speakers left out by the seed's 80 % draw
+chosen on train + dev only (exp3.py: simulated speaker shift, 31 speakers): human FA 1.4 %, Qwen3-TTS miss 1.2 %
+external data: none. eval: one run of run_logo.py --split eval --scores_dir results/hellcat2
