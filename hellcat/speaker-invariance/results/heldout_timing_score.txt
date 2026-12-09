@@ -1,0 +1,6 @@
+Main: invariant 68/70 (97.1%), mean 97.1%, worst 97.1%, flips 0, pairs 6-6/6
+Hard: invariant 160/175 (91.4%), mean 91.4%, flips 0
+  overlap_light: invariant 22/23, mean 95.7%, flips 0
+  overlap_heavy: invariant 85/91, mean 93.4%, flips 0
+  short_clean: invariant 16/17, mean 94.1%, flips 0
+  short_overlap: invariant 37/44, mean 84.1%, flips 0

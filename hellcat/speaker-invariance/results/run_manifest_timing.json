@@ -1,0 +1,102 @@
+{
+  "system": "timing",
+  "config": {
+    "models": [
+      "resnet34",
+      "resnet152",
+      "resnet221",
+      "resnet293",
+      "ecapa1024",
+      "dfresnet114"
+    ],
+    "tile_seconds": 2.0,
+    "refine": true,
+    "margin": 0.1,
+    "min_dur": 1.0,
+    "lam": 1.0,
+    "w_abut": 0.2,
+    "w_overlap": 1.0
+  },
+  "conditions": [
+    "pad0000ms_fwd",
+    "pad0500ms_fwd",
+    "pad1000ms_fwd",
+    "pad1500ms_fwd",
+    "pad2000ms_fwd",
+    "pad2500ms_fwd",
+    "pad3000ms_fwd",
+    "pad3500ms_fwd",
+    "pad4000ms_fwd",
+    "pad0000ms_rev"
+  ],
+  "models": {
+    "resnet34": {
+      "repository": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "file": "voxceleb_resnet34_LM.onnx",
+      "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM/resolve/f0c48c298fd835726c27956a5d617bad7115627e/voxceleb_resnet34_LM.onnx",
+      "license": "CC-BY-4.0",
+      "bytes": 26530309,
+      "sha256": "7bb2f06e9df17cdf1ef14ee8a15ab08ed28e8d0ef5054ee135741560df2ec068"
+    },
+    "resnet152": {
+      "repository": "Wespeaker/wespeaker-voxceleb-resnet152-LM",
+      "revision": "4adba1525a6c9d5fff74b6df43a6ec97a86c4112",
+      "file": "voxceleb_resnet152_LM.onnx",
+      "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet152-LM/resolve/4adba1525a6c9d5fff74b6df43a6ec97a86c4112/voxceleb_resnet152_LM.onnx",
+      "license": "Apache-2.0",
+      "bytes": 79158228,
+      "sha256": "5b734353b4b410e222bbd124dd095537642237ad895727d18a3b9fee330262a8"
+    },
+    "resnet221": {
+      "repository": "Wespeaker/wespeaker-voxceleb-resnet221-LM",
+      "revision": "26732f43821f238bfb258c5ef54924a798e62118",
+      "file": "voxceleb_resnet221_LM.onnx",
+      "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet221-LM/resolve/26732f43821f238bfb258c5ef54924a798e62118/voxceleb_resnet221_LM.onnx",
+      "license": "Apache-2.0",
+      "bytes": 95037357,
+      "sha256": "e6b8c14c022288ca186de39f038a9bd9404be4f174ac8a6a3b8dbf229c8f607d"
+    },
+    "resnet293": {
+      "repository": "Wespeaker/wespeaker-voxceleb-resnet293-LM",
+      "revision": "6e6bffe5bf3d772a1f143dc6dbfea58a0799ea83",
+      "file": "voxceleb_resnet293_LM.onnx",
+      "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet293-LM/resolve/6e6bffe5bf3d772a1f143dc6dbfea58a0799ea83/voxceleb_resnet293_LM.onnx",
+      "license": "CC-BY-4.0",
+      "bytes": 114336285,
+      "sha256": "dbb1ccc7754caff552ebc46347a51aaee2669bb24efc740e665d1a1133d20e98"
+    },
+    "ecapa1024": {
+      "repository": "Wespeaker/wespeaker-voxceleb-ecapa-tdnn1024-LM",
+      "revision": "4a2565b246f1d0d00e2201b66a5ff9bc016a3306",
+      "file": "voxceleb_ECAPA1024_LM.onnx",
+      "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-ecapa-tdnn1024-LM/resolve/4a2565b246f1d0d00e2201b66a5ff9bc016a3306/voxceleb_ECAPA1024_LM.onnx",
+      "license": "Apache-2.0",
+      "bytes": 58766986,
+      "sha256": "92d2dbefe9a66d161b6dfd819e425270939a17a932bd9cbfeea85e2061c0929b"
+    },
+    "dfresnet114": {
+      "repository": "Wespeaker/wespeaker-voxceleb-gemini-DFresnet114-LM",
+      "revision": "7363a2fca98df66956636056443c89fe62baccc3",
+      "file": "voxceleb_gemini_dfresnet114_LM.onnx",
+      "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-gemini-DFresnet114-LM/resolve/7363a2fca98df66956636056443c89fe62baccc3/voxceleb_gemini_dfresnet114_LM.onnx",
+      "license": "Apache-2.0",
+      "bytes": 26024624,
+      "sha256": "269445cc5c6c0b5324a7ae6f89713ad478bf20a1eda596f74aa530154622c41e"
+    }
+  },
+  "new_embeddings_computed_per_condition": {
+    "pad0000ms_fwd": 2502,
+    "pad0500ms_fwd": 0,
+    "pad1000ms_fwd": 0,
+    "pad1500ms_fwd": 0,
+    "pad2000ms_fwd": 0,
+    "pad2500ms_fwd": 0,
+    "pad3000ms_fwd": 0,
+    "pad3500ms_fwd": 0,
+    "pad4000ms_fwd": 0,
+    "pad0000ms_rev": 0
+  },
+  "labels_or_transcripts_read": false,
+  "elapsed_seconds": 167.80789509999886
+}

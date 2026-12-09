@@ -1,0 +1,14 @@
+== held-out scoring #1 (timing, primary) 2026-12-10 02:14:44 KST
+Main: invariant 68/70 (97.1%), mean 97.1%, worst 97.1%, flips 0, pairs 6-6/6
+Hard: invariant 160/175 (91.4%), mean 91.4%, flips 0
+  overlap_light: invariant 22/23, mean 95.7%, flips 0
+  overlap_heavy: invariant 85/91, mean 93.4%, flips 0
+  short_clean: invariant 16/17, mean 94.1%, flips 0
+  short_overlap: invariant 37/44, mean 84.1%, flips 0
+== held-out scoring #2 (acoustic, secondary) 2026-12-10 02:14:44 KST
+Main: invariant 69/70 (98.6%), mean 98.6%, worst 98.6%, flips 0, pairs 6-6/6
+Hard: invariant 112/175 (64.0%), mean 64.0%, flips 0
+  overlap_light: invariant 22/23, mean 95.7%, flips 0
+  overlap_heavy: invariant 56/91, mean 61.5%, flips 0
+  short_clean: invariant 16/17, mean 94.1%, flips 0
+  short_overlap: invariant 18/44, mean 40.9%, flips 0
