@@ -7,7 +7,7 @@ Speech Recognition Challenge 2026(아주대학교 음성인식)에서 1조(Hellc
 |---|---|---|---|---|---|---|
 | [team03_trust-your-ears](team03_trust-your-ears/) | 3조 [Trust Your Ears](https://github.com/jhparktime/TURST-YOUR-EARS) | 음성을 듣고 받아쓰기 초안 교정 | Micro CER ↓ | **0.892 %** | 1.280 % | 이슈 (자동 재채점) |
 | [team06_tactical-whisper](team06_tactical-whisper/) | 6조 [Speech Challenge 2026](https://github.com/jyj-08/Speech-Challenge-2026) | 무전기 대역 + 강한 잡음 속 영어 인식 | WER ↓ | **24.33 %** | 44.23 % | PR (병합됨) |
-| [team08_campusvoice-rt](team08_campusvoice-rt/) | 8조 [CampusVoice-RT](https://github.com/ekgP525/asr-challenge) | 잡음 속 실시간 한국어 인식 (지연 ≤ 1.0 s) | 잡음 평균 CER ↓ | **9.92** | 12.27 | PR |
+| [team08_campusvoice-rt](team08_campusvoice-rt/) | 8조 [CampusVoice-RT](https://github.com/ekgP525/asr-challenge) | 잡음 속 실시간 한국어 인식 (지연 ≤ 1.0 s) | 잡음 평균 CER ↓ | **8.16** | 9.03 | PR |
 | [team12_kbo-listen](team12_kbo-listen/) | 12조 [KBO-Listen](https://github.com/jhm991231/kbo-listen) | 야구 중계를 듣고 볼카운트 맞히기 | exact ↑ | **99.5 %** (test) | 93.1 % | 이슈 |
 | [team17_kdf](team17_kdf/) | 17조 [KDF](https://github.com/JunYoungHur/kdf-challenge) | 한국어 생성 음성 탐지 (v1, v2) | v1 EER unseen ↓ / v2 최악 미탐지 ↓ | **4.60 % / 2.0 %** | 50.1 % / 85.4 % | 이슈 |
 | [ko-eot](ko-eot/) | 김지훈 조 [한국어 말차례 종료 판단](https://github.com/gimghoon/speech_leaderboard) | 사용자가 말을 끝냈는지 판단 (멈춤은 기다리고 끝은 빨리) | Ext-test Lat@5% ↓ | **568 ms** | 718 ms | 코드 제출 (이슈) |
