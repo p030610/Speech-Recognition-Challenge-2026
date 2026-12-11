@@ -1,0 +1,6 @@
+onnxruntime>=1.18
+sherpa-onnx>=1.10
+transformers>=4.40
+huggingface_hub>=0.30
+librosa>=0.10
+numpy<2

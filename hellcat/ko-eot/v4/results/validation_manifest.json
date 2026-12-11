@@ -1,0 +1,41 @@
+{
+  "harness_version": "0.1.0",
+  "span_set_id": "10441e1475fa",
+  "model_run_id": "hellcat_ko_eot_adapter__c44edf931d",
+  "dataset": {
+    "path": "livekit/eot-bench-data",
+    "split": "validation",
+    "min_silence_span": 0.1,
+    "language": "ko"
+  },
+  "load_dataset": {
+    "path": "livekit/eot-bench-data",
+    "name": "ko",
+    "split": "validation"
+  },
+  "model": {
+    "adapter": "hellcat_ko_eot_adapter:HellcatKoEotAdapter",
+    "adapter_id": "hellcat-smartturn-koending-v4",
+    "inference_interval": 0.1,
+    "transcript_lag": 0.5,
+    "display_name": "Hellcat SmartTurn+KoEnding"
+  },
+  "runtime": {
+    "batch_size": 32
+  },
+  "path": "livekit/eot-bench-data",
+  "name": "ko",
+  "repo_id": "livekit/eot-bench-data",
+  "subset": "ko",
+  "split": "validation",
+  "language": "ko",
+  "min_silence_span": 0.1,
+  "adapter_id": "hellcat-smartturn-koending-v4",
+  "adapter": "hellcat_ko_eot_adapter:HellcatKoEotAdapter",
+  "batch_size": 32,
+  "inference_interval": 0.1,
+  "transcript_lag": 0.5,
+  "n_rows": 7171,
+  "n_spans": 841,
+  "display_name": "Hellcat SmartTurn+KoEnding"
+}
